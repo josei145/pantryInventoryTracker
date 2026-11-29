@@ -139,10 +139,12 @@
       </div>
       <a href="#available-ingredients" data-i18n="availableIngredients">Available Ingredients</a>
       <a href="#out-of-stock" data-i18n="outOfStock">Out of Stock</a>
+      <a href="#hygiene-products" data-i18n="hygieneSection">Hygiene Products</a>
+
     </nav>
   </header>
 
-  <p class="daily-sync-notice" role="note" data-i18n="dailySyncNotice">Inventory is updated once daily at closing hours and reflects an evening estimate for next-day visitors—not live minute-by-minute stock.</p>
+  <p class="daily-sync-notice" role="note" data-i18n="dailySyncNotice">Inventory is updated once daily at closing hours and reflects an evening estimate for next-day visitors. Not live minute-by-minute stock.</p>
 
   <section class="page-intro" aria-labelledby="portal-title">
     <a class="back-home" href="index.html"><span aria-hidden="true">← </span><span data-i18n="backHome">Back to Home</span></a>
@@ -158,14 +160,14 @@
 
   <main id="inventory-list">
     <section id="available-ingredients" data-setup="ingredients">
-      <h2>Available Ingredients</h2>
-      <p>Example unit counts are placeholders. Check with the pantry for current stock.</p>
+      <h2 data-i18n="availableIngredients">Available Ingredients</h2>
+      <p data-i18n="availableIngredientNote">Example unit counts are placeholders. Check with the pantry for current stock.</p>
       <p>
-        <label for="available-ingredient-search">Search available ingredients:</label><br>
+        <label for="available-ingredient-search" data-i18n="searchAvailable">Search available ingredients:</label><br>
         <input type="search" id="available-ingredient-search" name="available-ingredient-search">
       </p>
       <fieldset id="available-ingredient-letter-controls">
-        <legend>Filter by First Letter (Choose One):</legend>
+        <legend data-i18n="selectFirstLetter">Filter by First Letter (Choose One):</legend>
         <div id="available-ingredient-alphabet" class="alphabet-links"></div>
       </fieldset>
       <p id="available-ingredient-status" role="status" aria-live="polite" aria-atomic="true"></p>
@@ -417,33 +419,33 @@
     <hr>
 
     <section id="out-of-stock" data-setup="out-of-stock">
-      <h2>Out of Stock</h2>
-      <p>Out-of-stock items and restock estimates are examples only and are not live pantry or delivery information.</p>
+      <h2 data-i18n="outOfStock">Out of Stock</h2>
+      <p data-i18n="outOfStockNote">Out-of-stock items and restock estimates are examples only and are not live pantry or delivery information.</p>
       <fieldset id="restock-filter-controls">
-        <legend>Filter by Estimated Restock Time (Choose One):</legend>
+        <legend data-i18n="estimatedRestock">Filter by Estimated Restock Time (Choose One):</legend>
         <p>
           <input type="radio" id="restock-all" name="restock-time" value="all" checked>
-          <label for="restock-all">Show All Restock Estimates</label>
+          <label for="restock-all" data-i18n="allRestock">Show All Restock Estimates</label>
         </p>
         <p>
           <input type="radio" id="restock-two-days" name="restock-time" value="two-days">
-          <label for="restock-two-days">2 Days or Less</label>
+          <label for="restock-two-days" data-i18n="twoDaysOrLess">2 Days or Less</label>
         </p>
         <p>
           <input type="radio" id="restock-three-to-five-days" name="restock-time" value="three-to-five-days">
-          <label for="restock-three-to-five-days">3–5 Days</label>
+          <label for="restock-three-to-five-days" data-i18n="threeToFiveDays">3–5 Days</label>
         </p>
         <p>
           <input type="radio" id="restock-six-plus-days" name="restock-time" value="six-plus-days">
-          <label for="restock-six-plus-days">6+ Days</label>
+          <label for="restock-six-plus-days" data-i18n="sixPlusDays">6+ Days</label>
         </p>
       </fieldset>
       <p>
-        <label for="out-of-stock-search">Search out-of-stock items:</label><br>
+        <label for="out-of-stock-search" data-i18n="searchOutOfStock">Search out-of-stock items:</label><br>
         <input type="search" id="out-of-stock-search" name="out-of-stock-search">
       </p>
       <fieldset id="out-of-stock-letter-controls">
-        <legend>Filter by First Letter (Choose One):</legend>
+        <legend data-i18n="selectFirstLetter">Filter by First Letter (Choose One):</legend>
         <div id="out-of-stock-alphabet" class="alphabet-links"></div>
       </fieldset>
       <p id="out-of-stock-status" role="status" aria-live="polite" aria-atomic="true"></p>
@@ -513,14 +515,46 @@
         <li data-stock="out" data-restock-days="3"><strong>Watermelon (whole)</strong> - <span class="status-out">Out of Stock | 0 units | Restock expected in 3 days</span></li>
       </ul>
     </section>
+    <section id="hygiene-products" aria-labelledby="hygiene-heading">
+    <h2 id="hygiene-heading" data-i18n="hygieneSection">Hygiene Products</h2>
+    <p class="muted" data-i18n="hygieneDescription">
+      Essential toiletries and care items for clients and unhoused visitors. Availability is shown simply as In Stock or Out of Stock.
+    </p>
+    <p class="prototype-notice" data-i18n="nextDeliveryNotice">
+      Next expected pantry delivery: Check back Tuesday morning for general restocks (exact items vary by donation).
+    </p>
+      <ul>
+    <li data-hygiene-id="soap">
+      <strong data-i18n="hygieneSoap">Bar Soap &amp; Body Wash</strong>
+      <span class="status-in" data-i18n="inStock">In Stock</span>
+    </li>
+    <li data-hygiene-id="toothbrush">
+      <strong data-i18n="hygieneToothbrush">Toothbrushes &amp; Toothpaste</strong>
+      <span class="status-in" data-i18n="inStock">In Stock</span>
+    </li>
+    <li data-hygiene-id="deodorant">
+      <strong data-i18n="hygieneDeodorant">Deodorant</strong>
+      <span class="status-in" data-i18n="inStock">In Stock</span>
+    </li>
+    <li data-hygiene-id="pads">
+      <strong data-i18n="hygienePads">Sanitary Pads &amp; Tampons</strong>
+      <span class="status-in" data-i18n="inStock">In Stock</span>
+    </li>
+    <li data-hygiene-id="diapers">
+      <strong data-i18n="hygieneDiapers">Diapers (Sizes 1–5) &amp; Baby Wipes</strong>
+      <span class="status-out" data-i18n="outOfStockBadge">Out of Stock</span>
+    </li>
+    <li data-hygiene-id="shampoo">
+      <strong data-i18n="hygieneShampoo">Shampoo &amp; Conditioner</strong>
+      <span class="status-out" data-i18n="outOfStockBadge">Out of Stock</span>
+    </li>
+  </ul>
+  </section>
 
+    
   </main>
 
   <hr>
-
-  <footer>
-    <p>L.O.V.E. Client Portal Interface Prototype | SMLP 470</p>
-  </footer>
 
   <button type="button" id="back-to-top" class="back-to-top" aria-label="Top" data-i18n-aria-label="backToTop" hidden>
     <span aria-hidden="true">↑ </span><span data-i18n="backToTop">Top</span>
@@ -851,5 +885,12 @@
     updateOutOfStockList();
   </script>
   <script src="site.js"></script>
+
+  <hr class="footer-divider">
+  <footer class="home-footer">
+    <p data-i18n="samplePortalFooter">L.O.V.E. App Framework Prototype | SMLP 470</p>
+  </footer>
+
+
 </body>
 </html>

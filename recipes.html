@@ -171,7 +171,7 @@
     </nav>
   </header>
 
-  <p class="daily-sync-notice" role="note" data-i18n="dailySyncNotice">Inventory is updated once daily at closing hours and reflects an evening estimate for next-day visitors—not live minute-by-minute stock.</p>
+  <p class="daily-sync-notice" role="note" data-i18n="dailySyncNotice">Inventory is updated once daily at closing hours and reflects an evening estimate for next-day visitors. Not live minute-by-minute stock.</p>
 
   <section class="page-intro" aria-labelledby="portal-title">
     <a class="back-home" href="index.html"><span aria-hidden="true">← </span><span data-i18n="backHome">Back to Home</span></a>
@@ -212,8 +212,8 @@
     </fieldset>
 
     <fieldset>
-      <legend>Equipment You Have:</legend>
-      <p>Check what you have (or leave blank for all).</p>
+      <legend data-i18n="equipmentYouHave">Equipment You Have:</legend>
+      <p data-i18n="equipmentInstructions">Check what you have (or leave blank for all).</p>
       <div class="checkbox-options">
         <p>
           <input type="checkbox" id="tool-spoon" name="kitchen-tools" value="spoon">
@@ -313,27 +313,27 @@
     <br>
 
     <fieldset>
-      <legend>Preparation Time (Choose One):</legend>
+      <legend data-i18n="preparationTime">Preparation Time (Choose One):</legend>
       <div class="radio-options">
         <p>
           <input type="radio" id="time-all" name="preparation-time" value="all" checked>
-          <label for="time-all">Show All Preparation Times</label>
+          <label for="time-all" data-i18n="showAllTimes">Show All Preparation Times</label>
         </p>
         <p>
           <input type="radio" id="time-under-15" name="preparation-time" value="under-15">
-          <label for="time-under-15">Under 15 Minutes</label>
+          <label for="time-under-15" data-i18n="under15">Under 15 Minutes</label>
         </p>
         <p>
           <input type="radio" id="time-15-to-30" name="preparation-time" value="15-to-30">
-          <label for="time-15-to-30">15 to 30 Minutes</label>
+          <label for="time-15-to-30" data-i18n="15to30">15 to 30 Minutes</label>
         </p>
         <p>
           <input type="radio" id="time-30-to-60" name="preparation-time" value="30-to-60">
-          <label for="time-30-to-60">30 to 60 Minutes</label>
+          <label for="time-30-to-60" data-i18n="30to60">30 to 60 Minutes</label>
         </p>
         <p>
           <input type="radio" id="time-over-60" name="preparation-time" value="over-60">
-          <label for="time-over-60">Over 1 Hour</label>
+          <label for="time-over-60" data-i18n="over1Hour">Over 1 Hour</label>
         </p>
       </div>
     </fieldset>
@@ -342,34 +342,34 @@
 
     <!-- Checkbox and Dropdown Interfaces -->
     <fieldset>
-      <legend>Dietary Preferences & Options:</legend>
+      <legend data-i18n="dietaryPreferences">Dietary Preferences & Options:</legend>
       <p>
-        <label for="pref-stock-select">Stock availability:</label>
+        <label for="pref-stock-select" data-i18n="stockAvailability">Stock availability:</label>
         <select id="pref-stock-select" name="stock-status">
-          <option value="all" selected>Show All Items</option>
-          <option value="instock">In-stock items only</option>
+          <option value="all" selected data-i18n="showAllItems">Show All Items</option>
+          <option value="instock" data-i18n="inStockOnly">In-stock items only</option>
         </select>
       </p>
       <div class="checkbox-options">
         <p>
           <input type="checkbox" id="pref-soft" name="diet-pref" value="soft">
-          <label for="pref-soft">Soft Food Options Only</label>
+          <label for="pref-soft" data-i18n="softFoodOnly">Soft Food Options Only</label>
         </p>
         <p>
           <input type="checkbox" id="pref-utensils" name="diet-pref" value="utensils">
-          <label for="pref-utensils">Includes Eating Utensils</label>
+          <label for="pref-utensils" data-i18n="eatingUtensils">Includes Eating Utensils</label>
         </p>
         <p>
           <input type="checkbox" id="pref-ready" name="diet-pref" value="ready">
-          <label for="pref-ready">Ready to Eat / No Cooking Needed</label>
+          <label for="pref-ready" data-i18n="readyToEat">Ready to Eat / No Cooking Needed</label>
         </p>
         <p>
           <input type="checkbox" id="pref-easy-open" name="diet-pref" value="easy-open">
-          <label for="pref-easy-open">Easy-Open Packaging</label>
+          <label for="pref-easy-open" data-i18n="easyOpen">Easy-Open Packaging</label>
         </p>
         <p>
           <input type="checkbox" id="pref-no-appliance" name="diet-pref" value="no-appliance">
-          <label for="pref-no-appliance">No Cooking Appliance Needed</label>
+          <label for="pref-no-appliance" data-i18n="noApplianceNeeded">No Cooking Appliance Needed</label>
         </p>
       </div>
     </fieldset>
@@ -769,7 +769,7 @@
     <hr>
 
     <section id="available-ingredients" data-setup="ingredients">
-      <h2>Available Ingredients</h2>
+      <h2 data-i18n="availableIngredients">Available Ingredients</h2>
       <p>Example unit counts are placeholders. Check with the pantry for current stock.</p>
       <p>
         <label for="available-ingredient-search">Search available ingredients:</label><br>
@@ -1028,7 +1028,7 @@
     <hr>
 
     <section id="out-of-stock" data-setup="out-of-stock">
-      <h2>Out of Stock</h2>
+      <h2 data-i18n="outOfStock">Out of Stock</h2>
       <p>Out-of-stock items and restock estimates are examples only and are not live pantry or delivery information.</p>
       <fieldset id="restock-filter-controls">
         <legend>Filter by Estimated Restock Time (Choose One):</legend>
@@ -1128,10 +1128,6 @@
   </main>
 
   <hr>
-
-  <footer>
-    <p>L.O.V.E. Client Portal Interface Prototype | SMLP 470</p>
-  </footer>
 
   <button type="button" id="back-to-top" class="back-to-top" aria-label="Top" data-i18n-aria-label="backToTop" hidden>
     <span aria-hidden="true">↑ </span><span data-i18n="backToTop">Top</span>
@@ -1653,5 +1649,12 @@
     updateOutOfStockList();
   </script>
   <script src="site.js"></script>
+
+  <hr class="footer-divider">
+  <footer class="home-footer">
+    <p data-i18n="samplePortalFooter">L.O.V.E. App Framework Prototype | SMLP 470</p>
+  </footer>
+
+
 </body>
 </html>

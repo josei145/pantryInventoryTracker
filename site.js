@@ -13,7 +13,7 @@
       colorThemeGroup: "Color theme",
       settings: "Settings",
       sections: "Sections",
-      dailySyncNotice: "Inventory is updated once daily at closing hours and reflects an evening estimate for next-day visitors—not live minute-by-minute stock.",
+      dailySyncNotice: "Inventory is updated once daily at closing hours and reflects an evening estimate for next-day visitors. Not live minute-by-minute stock.",
       accessibilitySettings: "Accessibility Settings",
       closeSettings: "Close settings",
       closeSections: "Close sections",
@@ -48,6 +48,15 @@
       familyDinners: "Full Kitchen Required / Family Dinners",
       availableIngredients: "Available Ingredients",
       outOfStock: "Out of Stock",
+      hygieneSection: "Hygiene Products",
+      hygieneDescription: "Essential toiletries and care items for clients and unhoused visitors. Availability is shown simply as In Stock or Out of Stock.",
+      nextDeliveryNotice: "Next expected pantry delivery: Check back Tuesday morning for general restocks (exact items vary by donation).",
+      hygieneSoap: "Bar Soap & Body Wash",
+      hygieneToothbrush: "Toothbrushes & Toothpaste",
+      hygieneDeodorant: "Deodorant",
+      hygienePads: "Sanitary Pads & Tampons",
+      hygieneDiapers: "Diapers (Sizes 1–5) & Baby Wipes",
+      hygieneShampoo: "Shampoo & Conditioner",
       backHome: "Back to Home",
       backToTop: "Top",
       clientPortal: "Client Portal",
@@ -160,7 +169,7 @@
       portalsLocked: "Volunteer & Admin Portals are currently locked and are in development",
       homeFooter: "L.O.V.E. App Framework Prototype | SMLP 470",
       enterVolunteerPortal: "ENTER THE VOLUNTEER PORTAL",
-      adminPortalComingSoon: "ADMIN PORTAL — COMING SOON",
+      adminPortalComingSoon: "ADMIN PORTAL - COMING SOON",
       volunteerPortal: "Volunteer Portal",
       volunteerSignIn: "Volunteer Sign-In",
       prototypeDisclaimerTitle: "Prototype only:",
@@ -236,7 +245,7 @@
       handoffReceiptChannel: "Delivery Channel: {channel}",
       handoffReceiptPriority: "Priority: {priority}",
       handoffReceiptMessage: "Message: Click “View Sent Notes” above to view the full message.",
-      handoffReceiptNote: "Demo prototype — no live email or text is sent.",
+      handoffReceiptNote: "Demo prototype - no live email or text is sent.",
       handoffResent: "{actor} edited and resent a {priority} handoff note to {recipient} via {channel}.",
       privacyHeading: "Communication & Privacy Settings",
       privacyConsent: "You control how teammates can reach you. These preferences help prevent unwanted contact. Contact details are shown only to the volunteer groups you choose; admins can access them for coordination.",
@@ -314,7 +323,7 @@
       rolePartner: "Community Partner / Donor",
       roleOther: "Other",
       roleError: "Please select your role.",
-      urgentNeeded: "Urgent — needed before today's pantry pickup",
+      urgentNeeded: "Urgent - needed before today's pantry pickup",
       otherRoleOptional: "Specify your role (optional)",
       issueCategory: "Issue Category",
       chooseCategory: "Choose a category",
@@ -377,7 +386,7 @@
       colorThemeGroup: "Tema de color",
       settings: "Ajustes",
       sections: "Secciones",
-      dailySyncNotice: "El inventario se actualiza una vez al día al cierre y muestra una estimación nocturna para quienes visitan el día siguiente, no existencias en vivo minuto a minuto.",
+      dailySyncNotice: "El inventario se actualiza una vez al día al cierre y muestra una estimación nocturna para quienes visitan el día siguiente. No son existencias en vivo minuto a minuto.",
       accessibilitySettings: "Ajustes de accesibilidad",
       closeSettings: "Cerrar ajustes",
       closeSections: "Cerrar secciones",
@@ -413,6 +422,15 @@
       familyDinners: "Requiere cocina completa / Comidas familiares",
       availableIngredients: "Ingredientes disponibles",
       outOfStock: "Agotado",
+      hygieneSection: "Productos de higiene",
+      hygieneDescription: "Artículos esenciales de aseo personal para clientes y personas sin hogar. La disponibilidad se muestra simplemente como En stock o Agotado.",
+      nextDeliveryNotice: "Próxima entrega estimada de la despensa: Vuelva el martes por la mañana para reposiciones generales (los artículos exactos varían según la donación).",
+      hygieneSoap: "Jabón en barra y gel de baño",
+      hygieneToothbrush: "Cepillos y pasta de dientes",
+      hygieneDeodorant: "Desodorante",
+      hygienePads: "Toallas sanitarias y tampones",
+      hygieneDiapers: "Pañales (tallas 1–5) y toallitas húmedas",
+      hygieneShampoo: "Champú y acondicionador",
       backHome: "Volver al inicio",
       backToTop: "Arriba",
       clientPortal: "Portal para clientes",
@@ -525,7 +543,7 @@
       portalsLocked: "Los portales de voluntarios y administradores están en desarrollo",
       homeFooter: "Prototipo de la aplicación L.O.V.E. | SMLP 470",
       enterVolunteerPortal: "ENTRAR AL PORTAL PARA VOLUNTARIOS",
-      adminPortalComingSoon: "PORTAL DE ADMINISTRACIÓN — PRÓXIMAMENTE",
+      adminPortalComingSoon: "PORTAL DE ADMINISTRACIÓN - PRÓXIMAMENTE",
       volunteerPortal: "Portal para voluntarios",
       volunteerSignIn: "Inicio de sesión para voluntarios",
       prototypeDisclaimerTitle: "Solo prototipo:",
@@ -682,7 +700,7 @@
       rolePartner: "Socio comunitario / Donante",
       roleOther: "Otro",
       roleError: "Seleccione su función.",
-      urgentNeeded: "Urgente — se necesita antes de la recogida de hoy",
+      urgentNeeded: "Urgente - se necesita antes de la recogida de hoy",
       otherRoleOptional: "Especifique su función (opcional)",
       issueCategory: "Categoría del problema",
       chooseCategory: "Elija una categoría",
@@ -746,7 +764,7 @@
       colorThemeGroup: "Thème de couleur",
       settings: "Paramètres",
       sections: "Sections",
-      dailySyncNotice: "L’inventaire est mis à jour une fois par jour à la fermeture et donne une estimation en soirée pour le lendemain — pas un stock en direct minute par minute.",
+      dailySyncNotice: "L’inventaire est mis à jour une fois par jour à la fermeture et donne une estimation en soirée pour le lendemain. Il ne s'agit pas d'un stock en direct minute par minute.",
       accessibilitySettings: "Paramètres d'accessibilité",
       closeSettings: "Fermer les paramètres",
       closeSections: "Fermer les sections",
@@ -781,6 +799,15 @@
       familyDinners: "Cuisine complète requise / Repas familiaux",
       availableIngredients: "Ingrédients disponibles",
       outOfStock: "En rupture de stock",
+      hygieneSection: "Produits d'hygiène",
+      hygieneDescription: "Articles de toilette essentiels pour les clients et les personnes sans abri. La disponibilité est indiquée simplement comme En stock ou Rupture de stock.",
+      nextDeliveryNotice: "Prochaine livraison prévue : revenez mardi matin pour le réassort général (les articles exacts varient selon les dons).",
+      hygieneSoap: "Savon et gel douche",
+      hygieneToothbrush: "Brosses à dents et dentifrice",
+      hygieneDeodorant: "Déodorant",
+      hygienePads: "Serviettes hygiéniques et tampons",
+      hygieneDiapers: "Couches (tailles 1–5) et lingettes bébé",
+      hygieneShampoo: "Shampooing et après-shampooing",
       backHome: "Retour à l'accueil",
       backToTop: "Haut",
       clientPortal: "Portail client",
@@ -861,7 +888,7 @@
       portalsLocked: "Les portails bénévole et administrateur sont en cours de développement",
       homeFooter: "Prototype de l'application L.O.V.E. | SMLP 470",
       enterVolunteerPortal: "ENTRER DANS LE PORTAIL BÉNÉVOLE",
-      adminPortalComingSoon: "PORTAIL ADMIN — BIENTÔT DISPONIBLE",
+      adminPortalComingSoon: "PORTAIL ADMIN - BIENTÔT DISPONIBLE",
       volunteerPortal: "Portail bénévole",
       volunteerSignIn: "Connexion bénévole",
       next: "Suivant",
@@ -973,7 +1000,7 @@
       handoffReceiptEditedResent: "Identifiant : {reference} · Modifiée et renvoyée : {time}",
       handoffReceiptHeading: "Note de relève enregistrée",
       handoffReceiptMessage: "Message : cliquez sur « Voir les notes envoyées » ci-dessus pour lire le message complet.",
-      handoffReceiptNote: "Prototype de démonstration — aucun e-mail ou SMS réel n'est envoyé.",
+      handoffReceiptNote: "Prototype de démonstration - aucun e-mail ou SMS réel n'est envoyé.",
       handoffReceiptPriority: "Priorité : {priority}",
       handoffReceiptRecipient: "Destinataire : {recipient}",
       handoffReceiptSender: "Expéditeur : {sender}",
@@ -1081,7 +1108,7 @@
       unitPlural: "unités",
       unitSingular: "unité",
       unknownVolunteer: "Un bénévole",
-      urgentNeeded: "Urgent — nécessaire avant le retrait d'aujourd'hui",
+      urgentNeeded: "Urgent - nécessaire avant le retrait d'aujourd'hui",
       urgentPriority: "Urgente",
       viewSavedNotes: "Voir les notes enregistrées ({count})",
       viewSentNotes: "Voir les notes envoyées ({count})",
@@ -1176,7 +1203,20 @@
       if (triggerFlag && optionSvg) triggerFlag.replaceChildren(optionSvg.cloneNode(true));
       if (triggerCode) triggerCode.textContent = currentLanguage.toUpperCase();
       languageTrigger?.setAttribute("aria-label", translated("language"));
-      languageTrigger?.addEventListener("click", () => {
+      
+      
+    if (persist) savePreference("a11y-lang", currentLanguage);
+    if ((currentLanguage === "es" || currentLanguage === "fr") && voiceSelect && !voiceSelect.value) {
+      selectLanguageVoice(currentLanguage);
+    }
+    if (currentLanguage === "en" && voiceSelect?.value === autoVoiceName) {
+      voiceSelect.value = "";
+      autoVoiceName = null;
+    }
+    window.dispatchEvent(new CustomEvent("love-pantry-language-change", { detail: { language: currentLanguage } }));
+    updateDynamicMessages();
+  }
+  languageTrigger?.addEventListener("click", () => {
         const willOpen = languageMenu.hidden;
         closeDrawers();
         languageMenu.hidden = !willOpen;
@@ -1206,18 +1246,6 @@
           languageTrigger?.focus();
         }
       });
-      
-    if (persist) savePreference("a11y-lang", currentLanguage);
-    if ((currentLanguage === "es" || currentLanguage === "fr") && voiceSelect && !voiceSelect.value) {
-      selectLanguageVoice(currentLanguage);
-    }
-    if (currentLanguage === "en" && voiceSelect?.value === autoVoiceName) {
-      voiceSelect.value = "";
-      autoVoiceName = null;
-    }
-    window.dispatchEvent(new CustomEvent("love-pantry-language-change", { detail: { language: currentLanguage } }));
-    updateDynamicMessages();
-  }
 
   function updateDynamicMessages() {
     const visible = document.getElementById("visible-results-count");
@@ -1228,11 +1256,12 @@
     }
     const inventoryStatus = document.getElementById("inventory-status");
     if (inventoryStatus) {
-      const match = inventoryStatus.textContent.match(/Showing (\d+) sample (item|items)/);
-      inventoryStatus.textContent = match
+      const match = inventoryStatus.textContent.match(/\d+/);
+      const isNoMatch = /^(No |Ningún|Aucun)/i.test(inventoryStatus.textContent);
+      inventoryStatus.textContent = !isNoMatch && match
         ? translated("showingSample")
-          .replace("{count}", match[1])
-          .replace("{itemWord}", translated(Number(match[1]) === 1 ? "sampleItem" : "sampleItems"))
+          .replace("{count}", match[0])
+          .replace("{itemWord}", translated(Number(match[0]) === 1 ? "sampleItem" : "sampleItems"))
         : translated("noMatchingItems");
     }
     for (const [statusId, listNameKey] of [
@@ -1245,7 +1274,7 @@
       const letter = status.textContent.match(/starting with ([A-Z])/i)?.[1];
       const isAvailable = listNameKey === "availableIngredient";
       let message;
-      if (status.textContent.startsWith("No ")) {
+      if (/^(No |Ningún|Aucun)/i.test(status.textContent)) {
         const key = isAvailable
           ? letter ? "noMatchAvailableLetter" : "noMatchAvailable"
           : letter ? "noMatchOutLetter" : "noMatchOut";
@@ -2276,10 +2305,10 @@
         ["summaryRole", roleText],
         ["summaryCategory", categoryText],
         ["summaryPriority", translated(ticket.urgent ? "priorityUrgent" : "priorityStandard")],
-        ["summaryRelated", ticket.related || "—"],
+        ["summaryRelated", ticket.related || "-"],
         ["summaryDescription", ticket.description],
         ["summaryFollowUp", followUpText],
-        ["summaryContact", ticket.contact || "—"]
+        ["summaryContact", ticket.contact || "-"]
       ];
       rows.forEach(([key, value]) => {
         const row = document.createElement("li");
@@ -2425,10 +2454,10 @@
         `${translated("summaryRole")}: ${ticket.roleValue === "Other" ? ticket.otherRole || translated("roleOther") : translated(roleKeys[ticket.roleValue])}`,
         `${translated("summaryCategory")}: ${translated(ticket.categoryKey)}`,
         `${translated("summaryPriority")}: ${translated(ticket.urgent ? "priorityUrgent" : "priorityStandard")}`,
-        `${translated("summaryRelated")}: ${ticket.related || "—"}`,
+        `${translated("summaryRelated")}: ${ticket.related || "-"}`,
         `${translated("summaryDescription")}: ${ticket.description}`,
         `${translated("summaryFollowUp")}: ${translated(ticket.followUpKey)}`,
-        `${translated("summaryContact")}: ${ticket.contact || "—"}`
+        `${translated("summaryContact")}: ${ticket.contact || "-"}`
       ];
       try {
         await navigator.clipboard.writeText(lines.join("\n"));
@@ -2998,7 +3027,7 @@
         if (emailVisible) details.push(person.email);
         if (phoneVisible) details.push(person.phone);
         const contactLabel = details.length
-          ? `${person.name} — ${details.join(" • ")}`
+          ? `${person.name} - ${details.join(" • ")}`
           : `${person.name} (${translated("adminOnlyContact")})`;
         const option = document.createElement("option");
         option.value = contactLabel;
@@ -3198,7 +3227,7 @@
       const priority = translated(note.priority === "urgent" ? "urgentPriority" : "generalPriority");
       const recipient = note.recipientType === "admin"
         ? translated("pantryAdmin")
-        : `${note.recipientName}${note.recipientContact ? ` — ${note.recipientContact}` : ""}`;
+        : `${note.recipientName}${note.recipientContact ? ` - ${note.recipientContact}` : ""}`;
       document.getElementById("handoff-receipt-subtitle").textContent = formatText(
         wasResent ? "handoffReceiptEditedResent" : "handoffReceiptSent",
         { reference: note.referenceId, time: wasResent ? note.editedAt : note.timestamp }
@@ -3245,7 +3274,7 @@
         const recipientName = note.recipientType === "admin" ? translated("pantryAdmin") : note.recipientName;
         const recipient = document.createElement("p");
         recipient.textContent = formatText("sentNoteRecipient", {
-          recipient: `${recipientName}${note.recipientContact ? ` — ${note.recipientContact}` : ""}`
+          recipient: `${recipientName}${note.recipientContact ? ` - ${note.recipientContact}` : ""}`
         });
         const channelValue = translated(note.channel === "sms" ? "textChannel" : note.channel === "both" ? "bothChannels" : "emailChannel");
         const channel = document.createElement("p");
@@ -3830,4 +3859,957 @@
   applyLanguage(currentLanguage, false);
 
   window.addEventListener("beforeunload", stopSpeech);
+    const extraCatalogTitlesEs = new Map(Object.entries({
+    "Bar Soap & Body Wash": "Jabón en barra y gel de baño",
+    "Toothbrushes & Toothpaste": "Cepillos y pasta de dientes",
+    "Deodorant": "Desodorante",
+    "Sanitary Pads & Tampons": "Toallas sanitarias y tampones",
+    "Diapers (Sizes 1–5) & Baby Wipes": "Pañales (tallas 1–5) y toallitas húmedas",
+    "Shampoo & Conditioner": "Champú y acondicionador",
+    "Boston lettuce": "Lechuga mantecosa (Boston)",
+    "Confectioners' sugar": "Azúcar glass / impalpable",
+    "Cream of tartar": "Cremor tártaro",
+    "Flour (all purpose, whole wheat or pastry)": "Harina (todo uso, integral o para repostería)",
+    "Hot sauce (Tabasco, Sriracha or sambal)": "Salsa picante (Tabasco, Sriracha o sambal)",
+    "Lettuce (romaine or mixed greens)": "Lechuga (romana o mezcla de hojas verdes)",
+    "Long-grain white rice": "Arroz blanco de grano largo",
+    "Mustard (Dijon or whole grain)": "Mostaza (Dijon o integral)",
+    "Old-fashioned rolled oats": "Avena tradicional en hojuelas",
+    "Paprika (sweet and smoked)": "Pimentón (dulce y ahumado)",
+    "Plain yogurt (regular or Greek)": "Yogur natural (normal o griego)",
+    "Red wine vinegar": "Vinagre de vino tinto",
+    "Rice vinegar (unseasoned)": "Vinagre de arroz (sin sazonar)",
+    "Salads/Greens": "Ensaladas / Hojas verdes",
+    "Sandwich bread": "Pan de molde",
+    "Seasonal beefsteak tomatoes": "Tomates bola de temporada",
+    "Soy sauce or tamari": "Salsa de soya o tamari",
+    "Tomatoes (Diced, crushed, paste, & peeled)": "Tomates (en cubos, triturados, en pasta y pelados)",
+    "White potatoes": "Papas blancas",
+    "Whole nutmeg": "Nuez moscada entera",
+    "Blue cheese": "Queso azul",
+    "Boneless, skinless chicken breasts (freezer)": "Pechugas de pollo sin hueso ni piel (congeladas)",
+    "Chocolate (chips or bar)": "Chocolate (chispas o barra)",
+    "Chicken (Canned & pouches)": "Pollo (enlatado y en bolsa)",
+    "Chicken breast (Canned & pouches)": "Pechuga de pollo (enlatada y en bolsa)",
+    "Mac and cheese (Cups & boxes)": "Macarrones con queso (vasitos y cajas)",
+    "Oatmeal (Packets, containers, & boxes)": "Avena (sobres, envases y cajas)",
+    "Tuna (Canned & pouches)": "Atún (enlatado y en bolsa)"
+  }));
+
+  const extraCatalogTitlesFr = new Map(Object.entries({
+    "Bar Soap & Body Wash": "Savon et gel douche",
+    "Toothbrushes & Toothpaste": "Brosses à dents et dentifrice",
+    "Deodorant": "Déodorant",
+    "Sanitary Pads & Tampons": "Serviettes hygiéniques et tampons",
+    "Diapers (Sizes 1–5) & Baby Wipes": "Couches (tailles 1–5) et lingettes bébé",
+    "Shampoo & Conditioner": "Shampooing et après-shampooing",
+    "Boston lettuce": "Laitue Boston",
+    "Confectioners' sugar": "Sucre glace",
+    "Cream of tartar": "Crème de tartre",
+    "Flour (all purpose, whole wheat or pastry)": "Farine (tout usage, blé entier ou pâtisserie)",
+    "Hot sauce (Tabasco, Sriracha or sambal)": "Sauce piquante (Tabasco, Sriracha ou sambal)",
+    "Lettuce (romaine or mixed greens)": "Laitue (romaine ou jeunes pousses)",
+    "Long-grain white rice": "Riz blanc à grains longs",
+    "Mustard (Dijon or whole grain)": "Moutarde (Dijon ou à l'ancienne)",
+    "Old-fashioned rolled oats": "Flocons d'avoine à l'ancienne",
+    "Paprika (sweet and smoked)": "Paprika (doux et fumé)",
+    "Plain yogurt (regular or Greek)": "Yaourt nature (classique ou grec)",
+    "Red wine vinegar": "Vinaigre de vin rouge",
+    "Rice vinegar (unseasoned)": "Vinaigre de riz (non assaisonné)",
+    "Salads/Greens": "Salades / Légumes verts",
+    "Sandwich bread": "Pain de mie",
+    "Seasonal beefsteak tomatoes": "Tomates cœur de bœuf de saison",
+    "Soy sauce or tamari": "Sauce soja ou tamari",
+    "Tomatoes (Diced, crushed, paste, & peeled)": "Tomates (en dés, concassées, concentré et pelées)",
+    "White potatoes": "Pommes de terre blanches",
+    "Whole nutmeg": "Noix de muscade entière",
+    "Blue cheese": "Fromage bleu",
+    "Boneless, skinless chicken breasts (freezer)": "Blancs de poulet sans peau ni os (surgelés)",
+    "Chocolate (chips or bar)": "Chocolat (pépites ou tablette)",
+    "Chicken (Canned & pouches)": "Poulet (en conserve et en sachet)",
+    "Chicken breast (Canned & pouches)": "Blanc de poulet (en conserve et en sachet)",
+    "Mac and cheese (Cups & boxes)": "Macaronis au fromage (portions et boîtes)",
+    "Oatmeal (Packets, containers, & boxes)": "Flocons d'avoine (sachets, pots et boîtes)",
+    "Tuna (Canned & pouches)": "Thon (en conserve et en sachet)"
+  }));
+
+  for (const [k, v] of extraCatalogTitlesEs) catalogTitlesEs.set(k, v);
+  for (const [k, v] of extraCatalogTitlesFr) catalogTitlesFr.set(k, v);
+
+  function polishAllCatalogCards() {
+    document.querySelectorAll("#inventory-list > section > ul > li > strong").forEach((title) => {
+      const card = title.parentElement;
+      const source = card?.dataset.sourceTitle || title.textContent.trim();
+      if (card && !card.dataset.sourceTitle) card.dataset.sourceTitle = source;
+      if (currentLanguage === "es") {
+        const translatedEs = getCatalogTitle(catalogTitlesEs, source) || translateCatalogText(source);
+        title.textContent = capitalizeCatalogTitle(translatedEs);
+      } else if (currentLanguage === "fr") {
+        const translatedFr = getCatalogTitle(catalogTitlesFr, source) || translateCatalogText(source);
+        title.textContent = capitalizeCatalogTitle(translatedFr);
+      } else {
+        title.textContent = source;
+      }
+    });
+  }
+
+  polishAllCatalogCards();
+  window.addEventListener("love-pantry-language-change", polishAllCatalogCards);
+  window.addEventListener("love-pantry-inventory-updated", polishAllCatalogCards);
+
+     Object.assign(translations.en, { onThisPage: "On This Page" });
+  Object.assign(translations.es, { onThisPage: "En esta página" });
+  Object.assign(translations.fr, { onThisPage: "Sur cette page" });
+
+  function initializeScrollspySidebar() {
+    if (!sectionsDrawer) return;
+    const drawerLinks = Array.from(sectionsDrawer.querySelectorAll("a[href^='#']"));
+    if (!drawerLinks.length) return;
+
+    const sidebar = document.createElement("nav");
+    sidebar.className = "page-scrollspy";
+    sidebar.setAttribute("aria-labelledby", "scrollspy-heading");
+
+    const heading = document.createElement("h2");
+    heading.id = "scrollspy-heading";
+    heading.dataset.i18n = "onThisPage";
+    heading.textContent = translated("onThisPage");
+
+    const list = document.createElement("ul");
+    sidebar.append(heading, list);
+    const pageIntro = document.querySelector(".page-intro");
+    if (pageIntro) pageIntro.insertAdjacentElement("afterend", sidebar);
+    else document.body.prepend(sidebar);
+
+    function syncSidebarLinks() {
+      const links = Array.from(sectionsDrawer.querySelectorAll("a[href^='#']"));
+      list.replaceChildren();
+      links.forEach((sourceLink) => {
+        const targetId = sourceLink.getAttribute("href")?.slice(1);
+        const targetEl = targetId ? document.getElementById(targetId) : null;
+        if (!targetEl || targetEl.closest("[hidden]")) return;
+
+        const li = document.createElement("li");
+        const link = document.createElement("a");
+        link.href = "#" + targetId;
+        link.textContent = sourceLink.textContent.trim();
+        if (sourceLink.closest(".sections-sublist")) {
+          link.className = "scrollspy-sublink";
+        }
+        li.append(link);
+        list.append(li);
+      });
+      updateActiveSection();
+    }
+
+    function updateActiveSection() {
+      if (sectionsTrigger?.hidden) {
+        sidebar.hidden = true;
+        return;
+      }
+      sidebar.hidden = false;
+      const navLinks = Array.from(list.querySelectorAll("a"));
+      if (!navLinks.length) return;
+
+      let activeLink = navLinks;
+      const offset = 150;
+      for (const link of navLinks) {
+        const target = document.getElementById(link.getAttribute("href").slice(1));
+        if (target && target.getBoundingClientRect().top <= offset) {
+          activeLink = link;
+        }
+      }
+      navLinks.forEach((link) => {
+        const isCurrent = link === activeLink;
+        link.classList.toggle("is-active", isCurrent);
+        if (isCurrent) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+    }
+
+    syncSidebarLinks();
+    window.addEventListener("scroll", updateActiveSection, { passive: true });
+    window.addEventListener("love-pantry-language-change", () => {
+      heading.textContent = translated("onThisPage");
+      syncSidebarLinks();
+    });
+    window.addEventListener("love-pantry-inventory-updated", syncSidebarLinks);
+    document.getElementById("filter-controls")?.addEventListener("change", syncSidebarLinks);
+    document.getElementById("volunteer-login-form")?.addEventListener("submit", () => setTimeout(syncSidebarLinks, 50));
+    document.getElementById("volunteer-sign-out")?.addEventListener("click", () => setTimeout(syncSidebarLinks, 50));
+    document.getElementById("admin-login-form")?.addEventListener("submit", () => setTimeout(syncSidebarLinks, 50));
+    document.getElementById("admin-sign-out")?.addEventListener("click", () => setTimeout(syncSidebarLinks, 50));
+  }
+
+  initializeScrollspySidebar();
+
+   Object.assign(translations.en, {
+    adminPageTitle: "Admin Portal | L.O.V.E. Pantry",
+    enterAdminPortal: "ENTER THE ADMIN PORTAL",
+    adminPortal: "Admin Portal",
+    adminSubtitle: "Streamlined coordinator dashboard for stock snapshots, partner deliveries, announcements, and shift verification.",
+    adminSignIn: "Coordinator / Admin Sign-In",
+    adminDisclaimer: "Preview the coordinator dashboard using the demo admin credential (admin@lovepantry.org).",
+    adminEmail: "Admin email",
+    adminEmailError: "Use admin@lovepantry.org or click “Fill Demo Admin Email” to preview.",
+    fillDemoAdminEmail: "Fill Demo Admin Email",
+    adminStockOverview: "Stock & Hygiene Snapshot",
+    adminInStockCountLabel: "Food Items In Stock",
+    adminOutStockCountLabel: "Out-of-Stock Alerts",
+    adminLastSyncLabel: "Last Closing Sync",
+    adminHygieneQuickToggle: "Quick Hygiene Availability (In Stock / Out of Stock)",
+    adminDeliveriesHeading: "Incoming Delivery Schedule",
+    adminDeliveriesDesc: "Track expected food bank deliveries and general drop-off categories.",
+    adminAddDeliveryHeading: "Log Expected Delivery",
+    adminDeliverySource: "Partner / Source & Category",
+    adminDeliveryDay: "Expected Day / Time",
+    adminAddDeliveryBtn: "Add to Schedule",
+    adminAnnouncementsHeading: "Pantry Announcements",
+    adminAnnouncementsDesc: "Publish a short alert for clients and volunteers (e.g., holiday hours or special distributions).",
+    adminAnnouncementLabel: "Active Banner Message",
+    adminPublishBtn: "Publish Notice",
+    adminClearBtn: "Clear Notice",
+    adminVolunteersHeading: "Volunteer Shift & Hours",
+    adminVolunteersDesc: "Review active shift coverage and verify student/community service hours.",
+    adminFooter: "L.O.V.E. Admin Portal Interface Prototype | SMLP 470",
+    adminVerifyHours: "Verify Hours",
+    adminHoursVerified: "✓ Hours Verified",
+    adminAnnouncementPublished: "Announcement published across the site.",
+    adminAnnouncementCleared: "Custom announcement cleared.",
+    volunteerFooter: "L.O.V.E. Volunteer Portal Interface Prototype | SMLP 470"
+  });
+
+  Object.assign(translations.es, {
+    adminPageTitle: "Portal de Administración | Despensa L.O.V.E.",
+    enterAdminPortal: "ENTRAR AL PORTAL DE ADMINISTRACIÓN",
+    adminPortal: "Portal de Administración",
+    adminSubtitle: "Panel simplificado para coordinadores: resumen de inventario, entregas, anuncios y verificación de horas.",
+    adminSignIn: "Inicio de sesión de coordinación / administración",
+    adminDisclaimer: "Vista previa del panel usando el correo de demostración (admin@lovepantry.org).",
+    adminEmail: "Correo de administración",
+    adminEmailError: "Use admin@lovepantry.org o haga clic en «Completar correo de administración».",
+    fillDemoAdminEmail: "Completar correo de administración",
+    adminStockOverview: "Resumen de inventario e higiene",
+    adminInStockCountLabel: "Alimentos en existencia",
+    adminOutStockCountLabel: "Alertas agotadas",
+    adminLastSyncLabel: "Última actualización al cierre",
+    adminHygieneQuickToggle: "Disponibilidad rápida de higiene (En stock / Agotado)",
+    adminDeliveriesHeading: "Calendario de entregas entrantes",
+    adminDeliveriesDesc: "Seguimiento de entregas del banco de alimentos y categorías generales.",
+    adminAddDeliveryHeading: "Registrar entrega prevista",
+    adminDeliverySource: "Socio / Origen y categoría",
+    adminDeliveryDay: "Día / Hora prevista",
+    adminAddDeliveryBtn: "Agregar al calendario",
+    adminAnnouncementsHeading: "Anuncios de la despensa",
+    adminAnnouncementsDesc: "Publique un aviso breve para clientes y voluntarios.",
+    adminAnnouncementLabel: "Mensaje del anuncio activo",
+    adminPublishBtn: "Publicar aviso",
+    adminClearBtn: "Borrar aviso",
+    adminVolunteersHeading: "Turnos y horas de voluntarios",
+    adminVolunteersDesc: "Revise la cobertura del turno y verifique las horas de servicio comunitario.",
+    adminFooter: "Prototipo del portal de administración de L.O.V.E. | SMLP 470",
+    adminVerifyHours: "Verificar horas",
+    adminHoursVerified: "✓ Horas verificadas",
+    adminAnnouncementPublished: "Anuncio publicado en todo el sitio.",
+    adminAnnouncementCleared: "Anuncio personalizado borrado.",
+    volunteerFooter: "Prototipo del portal para voluntarios de L.O.V.E. | SMLP 470"
+  });
+
+  Object.assign(translations.fr, {
+    adminPageTitle: "Portail Administrateur | Garde-manger L.O.V.E.",
+    enterAdminPortal: "ENTRER DANS LE PORTAIL ADMIN",
+    adminPortal: "Portail Administrateur",
+    adminSubtitle: "Tableau de bord simplifié pour la coordination : aperçu des stocks, livraisons, annonces et heures bénévoles.",
+    adminSignIn: "Connexion coordinateur / administrateur",
+    adminDisclaimer: "Prévisualisez le tableau de bord avec l'identifiant de démonstration (admin@lovepantry.org).",
+    adminEmail: "E-mail administrateur",
+    adminEmailError: "Utilisez admin@lovepantry.org ou cliquez sur « Remplir l'e-mail admin ».",
+    fillDemoAdminEmail: "Remplir l'e-mail admin",
+    adminStockOverview: "Aperçu des stocks et de l'hygiène",
+    adminInStockCountLabel: "Articles alimentaires en stock",
+    adminOutStockCountLabel: "Alertes de rupture",
+    adminLastSyncLabel: "Dernière mise à jour",
+    adminHygieneQuickToggle: "Disponibilité rapide hygiène (En stock / Rupture)",
+    adminDeliveriesHeading: "Calendrier des livraisons entrantes",
+    adminDeliveriesDesc: "Suivez les livraisons prévues de la banque alimentaire.",
+    adminAddDeliveryHeading: "Ajouter une livraison prévue",
+    adminDeliverySource: "Partenaire / Source et catégorie",
+    adminDeliveryDay: "Jour / Heure prévue",
+    adminAddDeliveryBtn: "Ajouter au calendrier",
+    adminAnnouncementsHeading: "Annonces du garde-manger",
+    adminAnnouncementsDesc: "Publiez une alerte courte pour les clients et bénévoles.",
+    adminAnnouncementLabel: "Message de bannière actif",
+    adminPublishBtn: "Publier l'annonce",
+    adminClearBtn: "Effacer l'annonce",
+    adminVolunteersHeading: "Quarts et heures des bénévoles",
+    adminVolunteersDesc: "Vérifiez la présence en quart et validez les heures de service.",
+    adminFooter: "Prototype du portail administrateur L.O.V.E. | SMLP 470",
+    adminVerifyHours: "Vérifier les heures",
+    adminHoursVerified: "✓ Heures vérifiées",
+    adminAnnouncementPublished: "Annonce publiée sur tout le site.",
+    adminAnnouncementCleared: "Annonce personnalisée effacée.",
+    volunteerFooter: "Prototype du portail bénévole L.O.V.E. | SMLP 470"
+  });
+
+  Object.assign(translations.en, {
+    adminDeliveryPartnerLabel: "DMV Food Bank / Rescue Partner",
+    adminDeliveryOtherLabel: "Specify Custom Partner / Organization Name",
+    adminDeliveryCategoryLabel: "Delivery Category",
+    adminDeliveryDaySelect: "Expected Day",
+    adminDeliveryTimeSelect: "Expected Time (30-Min Slots)",
+    adminDeliveryError: "Select a verified DMV partner from the list (or choose “Other” and enter a valid organization name).",
+    adminBroadcastCheckbox: "Also broadcast a site-wide alert below the inventory banner for all visitors",
+    adminBroadcastMsgLabel: "Site-Wide Alert Message (auto-filled or custom)",
+    adminBroadcastDurationLabel: "Auto-Expire After",
+    adminDurationManual: "Indefinite (until manually turned off)",
+    adminDurationHours: "Specific Number of Hours",
+    adminDurationDays: "Specific Number of Days",
+    adminDurationAmountLabel: "Duration",
+    adminTurnOffAlertBtn: "Turn Off Alert",
+    adminSelectPartnerOpt: "-- Select a DMV Food Bank or Partner --",
+    adminOtherPartnerOpt: "Other (Custom Partner / Local Store / Faith Group)",
+    catCannedGrains: "Canned Goods & Grains",
+    catFreshProduce: "Fresh Produce",
+    catFrozenMeats: "Frozen Meats & Poultry",
+    catDairy: "Dairy & Refrigerated",
+    catBakery: "Bakery & Bread",
+    catHygiene: "Hygiene & Household Essentials",
+    catMixed: "Mixed / General Drop-off",
+    dayMonday: "Monday",
+    dayTuesday: "Tuesday",
+    dayWednesday: "Wednesday",
+    dayThursday: "Thursday",
+    dayFriday: "Friday",
+    daySaturday: "Saturday",
+    adminLiveAlertPrefix: "Live Alert: ",
+    adminAlertIndefinite: " (Active until turned off)",
+    adminAlertExpiresPrefix: " (Expires: "
+
+  });
+
+  Object.assign(translations.es, {
+    adminDeliveryPartnerLabel: "Banco de alimentos / Socio de rescate (DMV)",
+    adminDeliveryOtherLabel: "Especifique el nombre del socio / organización",
+    adminDeliveryCategoryLabel: "Categoría de entrega",
+    adminDeliveryDaySelect: "Día previsto",
+    adminDeliveryTimeSelect: "Hora prevista (intervalos de 30 min)",
+    adminDeliveryError: "Seleccione un socio verificado de la lista (o elija «Other» e ingrese un nombre válido).",
+    adminBroadcastCheckbox: "Publicar también una alerta en todo el sitio debajo del aviso diario",
+    adminBroadcastMsgLabel: "Mensaje de alerta para todo el sitio (automático o personalizado)",
+    adminBroadcastDurationLabel: "Desactivar automáticamente después de",
+    adminDurationManual: "Indefinido (hasta apagarlo manualmente)",
+    adminDurationHours: "Número específico de horas",
+    adminDurationDays: "Número específico de días",
+    adminDurationAmountLabel: "Duración",
+    adminTurnOffAlertBtn: "Apagar alerta",
+    adminSelectPartnerOpt: "-- Seleccione un banco de alimentos o socio (DMV) --",
+    adminOtherPartnerOpt: "Otro (socio personalizado / tienda local / grupo comunitario)",
+    catCannedGrains: "Alimentos enlatados y granos",
+    catFreshProduce: "Frutas y verduras frescas",
+    catFrozenMeats: "Carnes y aves congeladas",
+    catDairy: "Lácteos y refrigerados",
+    catBakery: "Panadería y pan",
+    catHygiene: "Higiene y artículos del hogar",
+    catMixed: "Entrega mixta / general",
+    dayMonday: "Lunes",
+    dayTuesday: "Martes",
+    dayWednesday: "Miércoles",
+    dayThursday: "Jueves",
+    dayFriday: "Viernes",
+    daySaturday: "Sábado",
+    adminLiveAlertPrefix: "Alerta activa: ",
+    adminAlertIndefinite: " (Activa hasta apagarla)",
+    adminAlertExpiresPrefix: " (Vence: "
+  });
+
+  Object.assign(translations.fr, {
+    adminDeliveryPartnerLabel: "Banque alimentaire / Partenaire DMV",
+    adminDeliveryOtherLabel: "Précisez le nom du partenaire / de l'organisation",
+    adminDeliveryCategoryLabel: "Catégorie de livraison",
+    adminDeliveryDaySelect: "Jour prévu",
+    adminDeliveryTimeSelect: "Heure prévue (créneaux de 30 min)",
+    adminDeliveryError: "Sélectionnez un partenaire vérifié dans la liste (ou choisissez « Other » et saisissez un nom valide).",
+    adminBroadcastCheckbox: "Diffuser aussi une alerte sur tout le site sous la bannière quotidienne",
+    adminBroadcastMsgLabel: "Message d'alerte sur tout le site (automatique ou personnalisé)",
+    adminBroadcastDurationLabel: "Expiration automatique après",
+    adminDurationManual: "Indéfini (jusqu'à désactivation manuelle)",
+    adminDurationHours: "Nombre d'heures précis",
+    adminDurationDays: "Nombre de jours précis",
+    adminDurationAmountLabel: "Durée",
+    adminTurnOffAlertBtn: "Désactiver l'alerte",
+    adminSelectPartnerOpt: "-- Sélectionnez une banque alimentaire ou un partenaire DMV --",
+    adminOtherPartnerOpt: "Autre (partenaire personnalisé / magasin local / association)",
+    catCannedGrains: "Conserves et céréales",
+    catFreshProduce: "Fruits et légumes frais",
+    catFrozenMeats: "Viandes et volailles surgelées",
+    catDairy: "Produits laitiers et frais",
+    catBakery: "Boulangerie et pain",
+    catHygiene: "Hygiène et produits ménagers",
+    catMixed: "Livraison mixte / générale",
+    dayMonday: "Lundi",
+    dayTuesday: "Mardi",
+    dayWednesday: "Mercredi",
+    dayThursday: "Jeudi",
+    dayFriday: "Vendredi",
+    daySaturday: "Samedi",
+    adminLiveAlertPrefix: "Alerte active : ",
+    adminAlertIndefinite: " (Active jusqu'à désactivation)",
+    adminAlertExpiresPrefix: " (Expire : "
+
+  });
+  const deliveryCatEs = {
+    "Canned Goods & Grains": "Alimentos enlatados y granos",
+    "Fresh Produce": "Frutas y verduras frescas",
+    "Frozen Meats & Poultry": "Carnes y aves congeladas",
+    "Dairy & Refrigerated": "Lácteos y refrigerados",
+    "Bakery & Bread": "Panadería y pan",
+    "Hygiene & Household Essentials": "Higiene y artículos del hogar",
+    "Mixed / General Drop-off": "Entrega mixta / general"
+  };
+
+  const deliveryCatFr = {
+    "Canned Goods & Grains": "Conserves et céréales",
+    "Fresh Produce": "Fruits et légumes frais",
+    "Frozen Meats & Poultry": "Viandes et volailles surgelées",
+    "Dairy & Refrigerated": "Produits laitiers et frais",
+    "Bakery & Bread": "Boulangerie et pain",
+    "Hygiene & Household Essentials": "Hygiène et produits ménagers",
+    "Mixed / General Drop-off": "Livraison mixte / générale"
+  };
+
+  const deliveryDayEs = {
+    Monday: "el lunes",
+    Tuesday: "el martes",
+    Wednesday: "el miércoles",
+    Thursday: "el jueves",
+    Friday: "el viernes",
+    Saturday: "el sábado"
+  };
+
+  const deliveryDayFr = {
+    Monday: "lundi",
+    Tuesday: "mardi",
+    Wednesday: "mercredi",
+    Thursday: "jeudi",
+    Friday: "vendredi",
+    Saturday: "samedi"
+  };
+
+  function getActiveSiteAlert() {
+    try {
+      const raw = localStorage.getItem("love-pantry-site-alert");
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (!parsed || !parsed.message) return null;
+      if (parsed.expiresAt && Date.now() > Number(parsed.expiresAt)) {
+        localStorage.removeItem("love-pantry-site-alert");
+        return null;
+      }
+      return parsed;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function formatLocalizedTime(timeStr) {
+    if (!timeStr) return "";
+    if (currentLanguage === "en") return timeStr;
+    const match = /^(\d{1,2}):(\d{2})\s*(AM|PM)$/i.exec(timeStr.trim());
+    if (!match) return timeStr;
+    let hour = Number(match.at(1));
+    const min = match.at(2);
+    const period = match.at(3).toUpperCase();
+    if (period === "PM" && hour < 12) hour += 12;
+    if (period === "AM" && hour === 12) hour = 0;
+    return String(hour).padStart(2, "0") + ":" + min;
+  }
+
+
+  function formatLocalizedAlert(alertData) {
+    if (alertData.custom || !alertData.partner) return alertData.message;
+    const localizedTime = formatLocalizedTime(alertData.time);
+    if (currentLanguage === "es") {
+      const d = deliveryDayEs[alertData.day] || alertData.day;
+      const c = deliveryCatEs[alertData.category] || alertData.category;
+      return "Entrega prevista " + d + " a las " + localizedTime + ": " + alertData.partner + " - " + c;
+    }
+    if (currentLanguage === "fr") {
+      const d = deliveryDayFr[alertData.day] || alertData.day;
+      const c = deliveryCatFr[alertData.category] || alertData.category;
+      return "Livraison prévue " + d + " à " + localizedTime + " : " + alertData.partner + " - " + c;
+    }
+    return "Expected delivery " + alertData.day + " at " + alertData.time + ": " + alertData.partner + " - " + alertData.category;
+  }
+
+
+  function applyCustomSiteAnnouncement() {
+    const dailyBanner = document.querySelector(".daily-sync-notice");
+    if (!dailyBanner) return;
+    let alertBanner = document.getElementById("site-wide-alert-banner");
+    const active = getActiveSiteAlert();
+    if (!active) {
+      if (alertBanner) alertBanner.remove();
+      return;
+    }
+    if (!alertBanner) {
+      alertBanner = document.createElement("p");
+      alertBanner.id = "site-wide-alert-banner";
+      alertBanner.className = "site-wide-alert-banner";
+      alertBanner.setAttribute("role", "status");
+      dailyBanner.insertAdjacentElement("afterend", alertBanner);
+    }
+    alertBanner.textContent = "📢 " + formatLocalizedAlert(active);
+  }
+  applyCustomSiteAnnouncement();
+  window.addEventListener("love-pantry-language-change", applyCustomSiteAnnouncement);
+
+
+  function syncClientHygieneList() {
+    try {
+      const saved = JSON.parse(localStorage.getItem("love-pantry-hygiene") || "null");
+      if (!Array.isArray(saved)) return;
+      saved.forEach((item) => {
+        const li = document.querySelector('#hygiene-products li[data-hygiene-id="' + item.id + '"]');
+        const badge = li?.querySelector("span");
+        if (!li || !badge) return;
+        badge.className = item.inStock ? "status-in" : "status-out";
+        badge.dataset.i18n = item.inStock ? "inStock" : "outOfStockBadge";
+        badge.textContent = translated(badge.dataset.i18n);
+        li.classList.toggle("inventory-card-in", item.inStock);
+        li.classList.toggle("inventory-card-out", !item.inStock);
+      });
+    } catch (e) {}
+  }
+  syncClientHygieneList();
+  window.addEventListener("love-pantry-language-change", syncClientHygieneList);
+
+  function initializeAdminPortal() {
+    const loginSection = document.getElementById("admin-login");
+    if (!loginSection) return;
+    const dashboard = document.getElementById("admin-dashboard");
+    const loginForm = document.getElementById("admin-login-form");
+    const emailInput = document.getElementById("admin-email");
+    const loginError = document.getElementById("admin-login-error");
+
+    const hygieneDefaults = [
+      { id: "soap", key: "hygieneSoap", inStock: true },
+      { id: "toothbrush", key: "hygieneToothbrush", inStock: true },
+      { id: "deodorant", key: "hygieneDeodorant", inStock: true },
+      { id: "pads", key: "hygienePads", inStock: true },
+      { id: "diapers", key: "hygieneDiapers", inStock: false },
+      { id: "shampoo", key: "hygieneShampoo", inStock: false }
+    ];
+
+    const defaultDeliveries = [
+      { source: "Capital Area Food Bank - Canned Goods & Grains", day: "Monday, 9:30 AM" },
+      { source: "Maryland Food Bank - Fresh Produce & Frozen Meats", day: "Tuesday, 10:00 AM" }
+    ];
+
+    function renderAdminDashboard() {
+      try {
+        const storedInv = JSON.parse(localStorage.getItem("love-pantry-inventory") || "null");
+        if (storedInv && Array.isArray(storedInv.items)) {
+          const inCount = storedInv.items.filter((i) => Number(i.quantity) > 0).length;
+          const outCount = storedInv.items.length - inCount;
+          const inEl = document.getElementById("admin-instock-count");
+          const outEl = document.getElementById("admin-outstock-count");
+          if (inEl) inEl.textContent = String(inCount);
+          if (outEl) outEl.textContent = String(outCount);
+        }
+      } catch (e) {}
+
+      let hygieneState = hygieneDefaults;
+      try {
+        const savedHygiene = JSON.parse(localStorage.getItem("love-pantry-hygiene") || "null");
+        if (Array.isArray(savedHygiene)) hygieneState = savedHygiene;
+      } catch (e) {}
+
+      const hygieneList = document.getElementById("admin-hygiene-list");
+      if (hygieneList) {
+        hygieneList.replaceChildren(...hygieneState.map((item, idx) => {
+          const card = document.createElement("article");
+          card.className = "volunteer-item-card";
+          card.dataset.stock = item.inStock ? "instock" : "out";
+          const title = document.createElement("h4");
+          title.textContent = translated(item.key);
+          const toggleBtn = document.createElement("button");
+          toggleBtn.type = "button";
+          toggleBtn.className = "secondary-button";
+          toggleBtn.textContent = translated(item.inStock ? "stockInStatus" : "stockOutStatus");
+          toggleBtn.addEventListener("click", () => {
+            hygieneState[idx].inStock = !hygieneState[idx].inStock;
+            localStorage.setItem("love-pantry-hygiene", JSON.stringify(hygieneState));
+            renderAdminDashboard();
+          });
+          card.append(title, toggleBtn);
+          return card;
+        }));
+      }
+
+      let deliveries = defaultDeliveries;
+      try {
+        const savedDel = JSON.parse(localStorage.getItem("love-pantry-deliveries") || "null");
+        if (Array.isArray(savedDel)) deliveries = savedDel;
+      } catch (e) {}
+
+      const delList = document.getElementById("admin-delivery-list");
+      if (delList) {
+        delList.replaceChildren(...deliveries.map((d, idx) => {
+          const li = document.createElement("li");
+          li.className = "saved-note-card";
+
+          const headerRow = document.createElement("div");
+          headerRow.className = "volunteer-session-bar";
+          headerRow.style.margin = "0";
+          headerRow.style.padding = "0";
+          headerRow.style.border = "0";
+
+          const textWrap = document.createElement("span");
+          const strong = document.createElement("strong");
+          const dayParts = d.day.split(",");
+          const rawDay = dayParts.at(0) ? dayParts.at(0).trim() : "";
+          const rawTime = dayParts.at(1) ? dayParts.at(1).trim() : "";
+          const translatedDay = rawDay ? translated("day" + rawDay) : d.day;
+          strong.textContent = (rawTime ? translatedDay + ", " + formatLocalizedTime(rawTime) : translatedDay) + ": ";
+          textWrap.append(strong, document.createTextNode(d.source));
+
+          const btnGroup = document.createElement("span");
+          btnGroup.className = "confirmation-actions";
+          btnGroup.style.marginTop = "0";
+
+          const editBtn = document.createElement("button");
+          editBtn.type = "button";
+          editBtn.className = "secondary-button";
+          editBtn.textContent = translated("editNote");
+
+          const delBtn = document.createElement("button");
+          delBtn.type = "button";
+          delBtn.className = "secondary-button";
+          delBtn.textContent = translated("deleteNote");
+          delBtn.addEventListener("click", () => {
+            const updated = deliveries.filter((_, i) => i !== idx);
+            localStorage.setItem("love-pantry-deliveries", JSON.stringify(updated));
+            renderAdminDashboard();
+          });
+
+          btnGroup.append(editBtn, delBtn);
+          headerRow.append(textWrap, btnGroup);
+          li.append(headerRow);
+
+          editBtn.addEventListener("click", () => {
+            if (li.querySelector(".note-inline-editor")) return;
+            const editor = document.createElement("form");
+            editor.className = "note-inline-editor";
+
+            const daySelect = document.createElement("select");
+            ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"].forEach((dayName) => {
+              daySelect.append(new Option(dayName, dayName));
+            });
+
+            const parts = d.day.split(",");
+            if (parts[0]) daySelect.value = parts[0].trim();
+
+
+            const timeSelect = document.createElement("select");
+            for (let h = 7; h <= 19; h++) {
+              for (const m of ["00", "30"]) {
+                const p = h >= 12 ? "PM" : "AM";
+                const dh = h > 12 ? h - 12 : h;
+                const lbl = dh + ":" + m + " " + p;
+                timeSelect.append(new Option(lbl, lbl));
+              }
+            }
+            if (parts[1]) timeSelect.value = parts[1].trim();
+
+            const sourceInput = document.createElement("input");
+            sourceInput.type = "text";
+            sourceInput.value = d.source;
+            sourceInput.required = true;
+
+            const saveBtn = document.createElement("button");
+            saveBtn.type = "submit";
+            saveBtn.className = "submit-ticket";
+            saveBtn.textContent = translated("saveChanges");
+
+            const cancelBtn = document.createElement("button");
+            cancelBtn.type = "button";
+            cancelBtn.className = "secondary-button";
+            cancelBtn.textContent = translated("cancelEdit");
+            cancelBtn.addEventListener("click", () => renderAdminDashboard());
+
+            const rowActions = document.createElement("div");
+            rowActions.className = "confirmation-actions";
+            rowActions.append(saveBtn, cancelBtn);
+
+            editor.append(daySelect, timeSelect, sourceInput, rowActions);
+            editor.addEventListener("submit", (ev) => {
+              ev.preventDefault();
+              if (!sourceInput.value.trim()) return;
+              deliveries[idx] = {
+                day: daySelect.value + ", " + timeSelect.value,
+                source: sourceInput.value.trim()
+              };
+              localStorage.setItem("love-pantry-deliveries", JSON.stringify(deliveries));
+              renderAdminDashboard();
+            });
+            li.append(editor);
+          });
+
+          return li;
+        }));
+      }
+
+      const roster = [
+        { name: "Jessica O.", shift: "current", hours: "2.0 hrs" },
+        { name: "Marcus T.", shift: "current", hours: "3.5 hrs" },
+        { name: "Elena R.", shift: "current", hours: "3.0 hrs" },
+        { name: "Carlos M.", shift: "today", hours: "2.5 hrs" }
+      ];
+      const rosterList = document.getElementById("admin-volunteer-roster");
+      if (rosterList) {
+        rosterList.replaceChildren(...roster.map((v) => {
+          const li = document.createElement("li");
+          li.className = "shift-card " + (v.shift === "current" ? "shift-card-current" : "shift-card-today");
+          const info = document.createElement("span");
+          info.className = "shift-card-details";
+          const nameEl = document.createElement("strong");
+          nameEl.textContent = v.name;
+          const statusEl = document.createElement("span");
+          statusEl.className = "shift-status";
+          statusEl.textContent = v.hours + " · " + translated(v.shift === "current" ? "shiftOnFloorNow" : "shiftLaterEarlierToday");
+          info.append(nameEl, statusEl);
+          const verifyBtn = document.createElement("button");
+          verifyBtn.type = "button";
+          verifyBtn.className = "secondary-button";
+          verifyBtn.textContent = translated("adminVerifyHours");
+          verifyBtn.addEventListener("click", () => {
+            verifyBtn.textContent = translated("adminHoursVerified");
+            verifyBtn.disabled = true;
+          });
+          li.append(info, verifyBtn);
+          return li;
+        }));
+      }
+    }
+
+    function openAdminDashboard() {
+      loginSection.hidden = true;
+      dashboard.hidden = false;
+      if (sectionsTrigger) sectionsTrigger.hidden = false;
+      sessionStorage.setItem("love-admin-email", "admin@lovepantry.org");
+      renderAdminDashboard();
+    }
+
+    document.getElementById("fill-demo-admin")?.addEventListener("click", () => {
+      emailInput.value = "admin@lovepantry.org";
+      loginError.hidden = true;
+      emailInput.focus();
+    });
+
+    loginForm?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (emailInput.value.trim().toLowerCase() !== "admin@lovepantry.org") {
+        loginError.hidden = false;
+        emailInput.focus();
+        return;
+      }
+      openAdminDashboard();
+    });
+
+    document.getElementById("admin-sign-out")?.addEventListener("click", () => {
+      sessionStorage.removeItem("love-admin-email");
+      dashboard.hidden = true;
+      loginSection.hidden = false;
+      if (sectionsTrigger) sectionsTrigger.hidden = true;
+    });
+
+    const partnerSearchInput = document.getElementById("delivery-partner-search");
+    const otherPartnerWrap = document.getElementById("delivery-other-partner-wrap");
+    const otherPartnerInput = document.getElementById("delivery-other-partner");
+    const knownPartners = new Set(
+      Array.from(document.querySelectorAll("#delivery-partner-search option")).map((opt) => opt.value).filter(Boolean)
+    );
+
+    const otherOptionLabel = "Other (Custom Partner / Local Store / Faith Group)";
+
+    const broadcastCheck = document.getElementById("delivery-broadcast-check");
+    const broadcastOptions = document.getElementById("delivery-broadcast-options");
+    const broadcastMsgInput = document.getElementById("delivery-broadcast-message");
+    const durationModeSelect = document.getElementById("broadcast-duration-mode");
+    const durationAmountWrap = document.getElementById("broadcast-amount-wrap");
+    const durationAmountSelect = document.getElementById("broadcast-duration-amount");
+    const activeAlertBox = document.getElementById("active-site-alert-box");
+    const activeAlertSummary = document.getElementById("active-site-alert-summary");
+
+    function updateAutoBroadcastPreview() {
+      if (!broadcastMsgInput || broadcastMsgInput.dataset.userEdited === "true") return;
+      const rawPartner = partnerSearchInput ? partnerSearchInput.value.trim() : "";
+      const partner = rawPartner === otherOptionLabel
+        ? (otherPartnerInput?.value.trim() || "")
+        : rawPartner.replace(/\s*\([^)]*\)$/, "");
+      const cat = document.getElementById("delivery-category")?.value || "";
+      const d = document.getElementById("delivery-day")?.value || "";
+      const t = document.getElementById("delivery-time")?.value || "";
+      broadcastMsgInput.value = formatLocalizedAlert({
+        partner,
+        category: cat,
+        day: d,
+        time: t,
+        message: "Expected delivery " + d + " at " + t + ": " + partner + " - " + cat
+      });
+    }
+
+    function localizeDeliveryTimeDropdown() {
+      const timeSel = document.getElementById("delivery-time");
+      if (!timeSel) return;
+      Array.from(timeSel.options).forEach((opt) => {
+        opt.textContent = formatLocalizedTime(opt.value);
+      });
+    }
+    localizeDeliveryTimeDropdown();
+
+    function syncDurationOptions() {
+      if (!durationModeSelect || !durationAmountWrap || !durationAmountSelect) return;
+      const mode = durationModeSelect.value;
+      if (mode === "manual") {
+        durationAmountWrap.hidden = true;
+        return;
+      }
+      durationAmountWrap.hidden = false;
+      durationAmountSelect.replaceChildren();
+      const max = mode === "hours" ? 24 : 14;
+      const unitLabel = mode === "hours" ? "hour" : "day";
+      for (let i = 1; i <= max; i++) {
+        const label = i + " " + unitLabel + (i === 1 ? "" : "s");
+        durationAmountSelect.append(new Option(label, String(i)));
+      }
+    }
+
+    function refreshActiveAlertBannerBox() {
+      const current = getActiveSiteAlert();
+      if (!activeAlertBox || !activeAlertSummary) return;
+      if (!current) {
+        activeAlertBox.hidden = true;
+        return;
+      }
+      activeAlertBox.hidden = false;
+      const locale = currentLanguage === "es" ? "es-ES" : currentLanguage === "fr" ? "fr-FR" : [];
+      const expText = current.expiresAt
+        ? translated("adminAlertExpiresPrefix") + new Date(current.expiresAt).toLocaleString(locale, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + ")"
+        : translated("adminAlertIndefinite");
+      activeAlertSummary.textContent = translated("adminLiveAlertPrefix") + formatLocalizedAlert(current) + expText;
+    }
+
+    partnerSearchInput?.addEventListener("change", () => {
+      const isOther = partnerSearchInput.value.trim() === otherOptionLabel;
+      if (otherPartnerWrap) otherPartnerWrap.hidden = !isOther;
+      if (!isOther && otherPartnerInput) otherPartnerInput.value = "";
+      updateAutoBroadcastPreview();
+    });
+
+    broadcastMsgInput?.addEventListener("input", () => {
+      broadcastMsgInput.dataset.userEdited = "true";
+    });
+    broadcastCheck?.addEventListener("change", () => {
+      if (broadcastOptions) broadcastOptions.hidden = !broadcastCheck.checked;
+      if (broadcastCheck.checked) updateAutoBroadcastPreview();
+    });
+    durationModeSelect?.addEventListener("change", syncDurationOptions);
+    ["delivery-other-partner", "delivery-category", "delivery-day", "delivery-time"].forEach((id) => {
+      document.getElementById(id)?.addEventListener("input", updateAutoBroadcastPreview);
+      document.getElementById(id)?.addEventListener("change", updateAutoBroadcastPreview);
+    });
+
+    document.getElementById("turn-off-site-alert")?.addEventListener("click", () => {
+      localStorage.removeItem("love-pantry-site-alert");
+      applyCustomSiteAnnouncement();
+      refreshActiveAlertBannerBox();
+    });
+
+    syncDurationOptions();
+    refreshActiveAlertBannerBox();
+
+    document.getElementById("admin-delivery-form")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const categorySelect = document.getElementById("delivery-category");
+      const daySelect = document.getElementById("delivery-day");
+      const timeSelect = document.getElementById("delivery-time");
+      const errorEl = document.getElementById("delivery-form-error");
+      const selectedPartner = partnerSearchInput ? partnerSearchInput.value.trim() : "";
+      const isOther = selectedPartner === otherOptionLabel;
+      const customPartner = otherPartnerInput ? otherPartnerInput.value.trim() : "";
+
+      const validPartner = isOther
+        ? customPartner.length >= 3 && /[a-zA-Z]/.test(customPartner)
+        : knownPartners.has(selectedPartner);
+
+      if (!validPartner) {
+        if (errorEl) errorEl.hidden = false;
+        const target = isOther ? otherPartnerInput : partnerSearchInput;
+        target?.setAttribute("aria-invalid", "true");
+        target?.focus();
+        return;
+      }
+
+      if (errorEl) errorEl.hidden = true;
+      partnerSearchInput?.removeAttribute("aria-invalid");
+      otherPartnerInput?.removeAttribute("aria-invalid");
+
+      const cleanPartnerName = isOther ? customPartner : selectedPartner.replace(/\s*\([^)]*\)$/, "");
+      const category = categorySelect ? categorySelect.value : "Mixed / General Drop-off";
+      const source = cleanPartnerName + " - " + category;
+      const day = (daySelect ? daySelect.value : "Tuesday") + ", " + (timeSelect ? timeSelect.value : "9:30 AM");
+
+      const saved = JSON.parse(localStorage.getItem("love-pantry-deliveries") || "null") || defaultDeliveries;
+      saved.unshift({ source, day });
+      localStorage.setItem("love-pantry-deliveries", JSON.stringify(saved));
+
+      if (broadcastCheck && broadcastCheck.checked && broadcastMsgInput) {
+        const msg = broadcastMsgInput.value.trim();
+        if (msg) {
+          const mode = durationModeSelect ? durationModeSelect.value : "manual";
+          const amt = Number(durationAmountSelect ? durationAmountSelect.value : 1) || 1;
+          const expiresAt = mode === "hours"
+            ? Date.now() + amt * 3600 * 1000
+            : mode === "days"
+              ? Date.now() + amt * 86400 * 1000
+              : null;
+          localStorage.setItem("love-pantry-site-alert", JSON.stringify({
+            message: msg,
+            expiresAt,
+            custom: broadcastMsgInput.dataset.userEdited === "true",
+            partner: cleanPartnerName,
+            category,
+            day: daySelect ? daySelect.value : "",
+            time: timeSelect ? timeSelect.value : ""
+          }));
+
+          applyCustomSiteAnnouncement();
+          refreshActiveAlertBannerBox();
+        }
+      }
+
+      e.target.reset();
+      if (otherPartnerWrap) otherPartnerWrap.hidden = true;
+      if (broadcastMsgInput) delete broadcastMsgInput.dataset.userEdited;
+      if (broadcastOptions) broadcastOptions.hidden = true;
+      renderAdminDashboard();
+    });
+
+    if (sessionStorage.getItem("love-admin-email") === "admin@lovepantry.org") {
+      openAdminDashboard();
+    }
+    window.addEventListener("love-pantry-language-change", () => {
+      if (!dashboard.hidden) {
+        localizeDeliveryTimeDropdown();
+        renderAdminDashboard();
+        refreshActiveAlertBannerBox();
+        updateAutoBroadcastPreview();
+      }
+    });
+  }
+
+  initializeAdminPortal();
+  applyLanguage(currentLanguage, false);
 })();
+

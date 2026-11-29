@@ -196,11 +196,11 @@ body {
   font-size: 1rem;
 }
 
-body[data-portal-mode="inventory"] > hr,
-body[data-portal-mode="inventory"] > br,
-body[data-portal-mode="inventory"] #inventory-list > hr {
+body > hr:not(.footer-divider),
+#inventory-list hr {
   display: none;
 }
+
 
 main,
 footer,
@@ -824,23 +824,23 @@ html[data-theme="high-contrast"] .setting-options button[aria-pressed="true"] {
   background: var(--volunteer-accent-hover);
 }
 
-.portal-link.admin-portal-link,
-.portal-link.admin-portal-link:hover {
-  background: #64748b;
+.portal-link.admin-portal-link:hover,
+.admin-portal-link:hover {
+  background: #7f1d1d;
   color: #ffffff;
 }
-
 .volunteer-portal-link:hover {
   border-color: var(--volunteer-accent-hover);
   background: var(--volunteer-accent-hover);
   color: var(--volunteer-text);
 }
 
+.portal-link.admin-portal-link,
 .admin-portal-link {
-  border-color: var(--border);
-  background: #64748b;
+  border-color: #7f1d1d;
+  background: #991b1b;
   color: #ffffff;
-  cursor: not-allowed;
+  cursor: pointer;
 }
 
 .muted,
@@ -849,12 +849,20 @@ html[data-theme="high-contrast"] .setting-options button[aria-pressed="true"] {
 }
 
 .footer-divider {
-  margin-top: 3.75rem;
+  width: 100%;
+  margin: 2rem 0 1rem;
+  border: 0;
+  border-top: 0.0625rem solid var(--border);
 }
 
 .home-footer {
+  width: 100%;
+  padding-bottom: 1.5rem;
   color: var(--muted);
+  font-size: 0.92rem;
+  text-align: center;
 }
+
 
 .home-footer p {
   margin-bottom: 0;
@@ -1469,26 +1477,80 @@ select {
   margin-bottom: 0;
 }
 
-#volunteer-login {
+#volunteer-login,
+#admin-login {
   max-width: 40rem;
   margin: 2rem auto;
 }
 
 #volunteer-login-form,
-#donation-form {
+#admin-login-form,
+#donation-form,
+#admin-delivery-form,
+#admin-announcement-form {
   display: grid;
   gap: 0.65rem;
 }
 
 #volunteer-login-form > label,
-#donation-form > label {
+#admin-login-form > label,
+#donation-form > label,
+#admin-delivery-form > label,
+#admin-announcement-form > label {
   margin-top: 0.4rem;
   font-weight: 700;
 }
 
 #volunteer-login-form > input,
+#admin-login-form > input,
 #donation-form > input,
 #donation-form > select,
+#volunteer-login-form > input,
+#admin-login-form > input,
+#donation-form > input,
+#donation-form > select,
+#admin-delivery-form > input,
+#delivery-partner-search,
+#delivery-other-partner,
+#delivery-category,
+#delivery-day,
+#delivery-time,
+#delivery-broadcast-message,
+#broadcast-duration-mode,
+#broadcast-duration-amount {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.6rem 0.8rem;
+  border: 2px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--control-bg);
+  color: var(--text);
+  font: inherit;
+}
+
+#admin-deliveries {
+  padding: 1.75rem;
+}
+
+#admin-delivery-form {
+  display: grid;
+  gap: 0.85rem;
+  padding: 1.25rem;
+}
+
+.site-wide-alert-banner {
+  margin: -1.25rem 0 1.25rem;
+  padding: 0.55rem 0.85rem;
+  border-bottom: 0.125rem solid var(--in-border);
+  background: var(--in-bg);
+  color: var(--text);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+#admin-announcement-form > input,
 #volunteer-search,
 .quantity-input,
 .restock-input {
@@ -2013,6 +2075,8 @@ select {
   margin: 0.45rem 0;
 }
 
+#admin-dashboard[hidden],
+#admin-login[hidden],
 #volunteer-dashboard[hidden],
 #volunteer-login[hidden],
 .volunteer-item-card[hidden],
@@ -2066,5 +2130,125 @@ select {
     border-width: 0.125rem;
   }
 }
-html[data-i18n-pending] header [data-i18n],
-html[data-i18n-pending] .language-current-code,
+
+/* Responsive Page Layout with Sticky Scrollspy Sidebar */
+.page-scrollspy {
+  display: none;
+}
+
+.site-wide-alert-banner {
+  margin: 0 0 1.25rem;
+  padding: 0.6rem 0.9rem;
+  border: 0.125rem solid var(--in-border);
+  border-radius: 0.5rem;
+  background: var(--in-bg);
+  color: var(--text);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+body:has(#volunteer-login:not([hidden])) .page-intro,
+body:has(#admin-login:not([hidden])) .page-intro {
+  max-width: 40rem;
+  margin-inline: auto;
+}
+
+@media (min-width: 64rem) {
+  body:has(.page-scrollspy:not([hidden])) {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 1fr);
+    column-gap: 1.75rem;
+    align-items: start;
+    width: 100%;
+    max-width: 78rem;
+    overflow-x: clip;
+  }
+
+  body:has(.page-scrollspy:not([hidden])) > .site-header,
+  body:has(.page-scrollspy:not([hidden])) > .daily-sync-notice,
+  body:has(.page-scrollspy:not([hidden])) > .site-wide-alert-banner {
+    grid-column: 1 / -1;
+  }
+
+  body:has(.page-scrollspy:not([hidden])) > hr.footer-divider,
+  body:has(.page-scrollspy:not([hidden])) > footer {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+
+  body:has(.page-scrollspy:not([hidden])) > .page-scrollspy {
+    grid-column: 1;
+    grid-row: 4 / span 8;
+    position: sticky;
+    top: 5.5rem;
+    display: block;
+    max-height: calc(100vh - 7rem);
+    overflow-y: auto;
+    padding: 0.85rem;
+    border: 0.0625rem solid var(--border);
+    border-radius: 0.75rem;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+  }
+
+  body:has(.page-scrollspy:not([hidden])) > .page-intro,
+  body:has(.page-scrollspy:not([hidden])) > hr:not(.footer-divider),
+  body:has(.page-scrollspy:not([hidden])) > main,
+  body:has(.page-scrollspy:not([hidden])) > #filter-controls,
+  body:has(.page-scrollspy:not([hidden])) > #inventory-list {
+    grid-column: 2;
+    width: 100%;
+    max-width: none;
+    margin-inline: 0;
+    min-width: 0;
+  }
+
+
+  .page-scrollspy h2 {
+    margin: 0 0 0.5rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .page-scrollspy ul {
+    display: grid;
+    gap: 0.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .page-scrollspy a {
+    display: block;
+    padding: 0.35rem 0.55rem;
+    border-left: 0.2rem solid transparent;
+    border-radius: 0.25rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .page-scrollspy a:hover,
+  .page-scrollspy a:focus-visible {
+    background: var(--page-bg);
+    color: var(--text);
+  }
+
+  .page-scrollspy a.is-active {
+    border-left-color: var(--accent);
+    background: var(--page-bg);
+    color: var(--text);
+    font-weight: 800;
+  }
+
+  .page-scrollspy .scrollspy-sublink {
+    padding-left: 1.15rem;
+    font-size: 0.84rem;
+  }
+}

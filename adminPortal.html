@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="adminPageTitle">Admin Portal | L.O.V.E. Pantry</title>
+  <script>
+    try {
+      const lang = localStorage.getItem("a11y-lang");
+      if (lang === "en" || lang === "es" || lang === "fr") document.documentElement.lang = lang;
+      const size = localStorage.getItem("love-pantry-text-size");
+      if (size) document.documentElement.dataset.textSize = size;
+      const theme = localStorage.getItem("love-pantry-theme");
+      if (theme) document.documentElement.dataset.theme = theme;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand-link" href="index.html">L.O.V.E. Pantry</a>
+    <div class="nav-actions" role="group" aria-label="Page controls" data-i18n-aria-label="pageControls">
+      <div class="language-dropdown">
+        <button type="button" id="language-trigger" class="header-action language-trigger" aria-haspopup="true" aria-expanded="false" aria-label="Language">
+          <span class="language-current-flag" aria-hidden="true">
+            <svg width="20" height="14" viewBox="0 0 20 14"><rect width="20" height="14" fill="#b22234"/><path d="M0 2h20M0 6h20M0 10h20" stroke="#fff" stroke-width="2"/><rect width="8" height="8" fill="#3c3b6e"/></svg>
+          </span>
+          <span class="language-current-code">EN</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <div id="language-menu" class="language-menu" role="menu" hidden>
+          <button type="button" class="language-option" data-language="en" aria-pressed="true">
+            <svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#b22234"/><path d="M0 2h20M0 6h20M0 10h20" stroke="#fff" stroke-width="2"/><rect width="8" height="8" fill="#3c3b6e"/></svg>
+            <span>English (EN)</span>
+          </button>
+          <button type="button" class="language-option" data-language="es" aria-pressed="false">
+            <svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#aa151b"/><rect y="3.5" width="20" height="7" fill="#f1bf00"/></svg>
+            <span>Español (ES)</span>
+          </button>
+          <button type="button" class="language-option" data-language="fr" aria-pressed="false">
+            <svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><rect width="6.7" height="14" fill="#002395"/><rect x="6.7" width="6.7" height="14" fill="#fff"/><rect x="13.4" width="6.6" height="14" fill="#ed2939"/></svg>
+            <span>Français (FR)</span>
+          </button>
+        </div>
+      </div>
+      <a class="header-action support-link" href="support.html">
+        <span aria-hidden="true">🎫</span>
+        <span class="header-action-label" data-i18n="supportLink">Support</span>
+      </a>
+      <button type="button" id="settings-toggle" class="header-action" aria-expanded="false" aria-controls="settings-drawer">
+        <span aria-hidden="true">⚙</span>
+        <span class="header-action-label" data-i18n="settings">Settings</span>
+      </button>
+      <button type="button" id="sections-trigger" class="header-action" aria-expanded="false" aria-controls="sections-drawer" hidden>
+        <span aria-hidden="true">☰</span>
+        <span class="header-action-label" data-i18n="sections">Sections</span>
+      </button>
+    </div>
+
+    <aside id="settings-drawer" class="settings-drawer" aria-labelledby="settings-heading" hidden>
+      <div class="drawer-heading">
+        <h2 id="settings-heading" data-i18n="accessibilitySettings">Accessibility Settings</h2>
+        <button type="button" class="drawer-close" aria-label="Close settings">×</button>
+      </div>
+      <fieldset>
+        <legend data-i18n="textSize">Text Size</legend>
+        <div class="setting-options" role="group" aria-label="Text size" data-i18n-aria-label="textSizeGroup">
+          <button type="button" data-text-size="xs" aria-pressed="false">XS</button>
+          <button type="button" data-text-size="s" aria-pressed="false">S</button>
+          <button type="button" data-text-size="m" aria-pressed="true">M</button>
+          <button type="button" data-text-size="l" aria-pressed="false">L</button>
+          <button type="button" data-text-size="xl" aria-pressed="false">XL</button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend data-i18n="colorTheme">Color Theme</legend>
+        <div class="setting-options theme-options" role="group" aria-label="Color theme" data-i18n-aria-label="colorThemeGroup">
+          <button type="button" data-theme-choice="default" aria-pressed="true" data-i18n="defaultTheme">Default</button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false" data-i18n="darkTheme">Dark</button>
+          <button type="button" data-theme-choice="soft" aria-pressed="false" data-i18n="softTheme">Soft</button>
+          <button type="button" data-theme-choice="sepia" aria-pressed="false" data-i18n="sepiaTheme">Sepia</button>
+          <button type="button" data-theme-choice="colorblind" aria-pressed="false" data-i18n="colorblindSafe">Colorblind-Safe</button>
+          <button type="button" data-theme-choice="high-contrast" aria-pressed="false" data-i18n="highContrast">High Contrast</button>
+        </div>
+      </fieldset>
+      <section id="tts-section" aria-labelledby="tts-heading">
+        <h3 id="tts-heading" data-i18n="readAloud">Read Aloud</h3>
+        <div class="speech-actions">
+          <button type="button" id="tts-play" data-i18n="play">Play</button>
+          <button type="button" id="tts-pause" data-i18n="pause">Pause</button>
+          <button type="button" id="tts-stop" data-i18n="stop">Stop</button>
+        </div>
+        <div class="voice-controls">
+          <label for="tts-voice" data-i18n="voice">Voice</label>
+          <select id="tts-voice"><option value="" data-i18n="systemDefault">System Default</option></select>
+          <button type="button" id="tts-test" data-i18n="test">Test</button>
+        </div>
+        <p id="tts-spanish-voice-note" class="voice-help" data-i18n="spanishVoiceHelp">Spanish voices depend on your browser/OS (Microsoft Edge includes built-in Spanish voices).</p>
+        <label for="tts-rate"><span data-i18n="readingPace">Reading Pace</span> (<output id="tts-rate-value" for="tts-rate">1.0x</output>)</label>
+        <input type="range" id="tts-rate" min="0.5" max="2" step="0.1" value="1">
+        <label for="tts-volume"><span data-i18n="volume">Volume</span> (<output id="tts-volume-value" for="tts-volume">100%</output>)</label>
+        <input type="range" id="tts-volume" min="0" max="1" step="0.05" value="1">
+      </section>
+      <button type="button" class="reset-settings" data-i18n="resetSettings">Reset All Settings</button>
+    </aside>
+
+    <nav id="sections-drawer" class="sections-drawer" aria-labelledby="sections-heading" hidden>
+      <div class="drawer-heading">
+        <h2 id="sections-heading" data-i18n="jumpToSection">Jump to a Section</h2>
+        <button type="button" class="drawer-close" aria-label="Close sections">×</button>
+      </div>
+      <a href="#admin-overview" data-i18n="adminStockOverview">Stock &amp; Hygiene Snapshot</a>
+      <a href="#admin-deliveries" data-i18n="adminDeliveriesHeading">Incoming Delivery Schedule</a>
+      <a href="#admin-volunteers" data-i18n="adminVolunteersHeading">Volunteer Shift &amp; Hours</a>
+    </nav>
+  </header>
+
+  <p class="daily-sync-notice" data-i18n="dailySyncNotice">
+    Inventory is updated once daily at closing hours and reflects an evening estimate for next-day visitors. Not live minute-by-minute stock.
+  </p>
+
+  <div class="page-intro">
+    <a class="back-home" href="index.html">← <span data-i18n="backHome">Back to Home</span></a>
+    <h1 data-i18n="adminPortal">Admin Portal</h1>
+    <p class="muted" data-i18n="adminSubtitle">Streamlined coordinator dashboard for stock snapshots, partner deliveries, announcements, and shift verification.</p>
+  </div>
+  <main class="volunteer-main">
+    <section id="admin-login" class="volunteer-panel" aria-labelledby="admin-login-heading">
+      <h2 id="admin-login-heading" data-i18n="adminSignIn">Coordinator / Admin Sign-In</h2>
+      <div class="prototype-notice">
+        <p><strong data-i18n="prototypeDisclaimerTitle">Prototype only:</strong> <span data-i18n="adminDisclaimer">Preview the coordinator dashboard using the demo admin credential (admin@lovepantry.org).</span></p>
+      </div>
+      <form id="admin-login-form" novalidate>
+        <label for="admin-email" data-i18n="adminEmail">Admin email</label>
+        <input type="email" id="admin-email" placeholder="admin@lovepantry.org" required>
+        <p id="admin-login-error" class="form-error" role="alert" hidden data-i18n="adminEmailError">Use admin@lovepantry.org or click “Fill Demo Admin Email” to preview.</p>
+        <div class="confirmation-actions">
+          <button type="submit" class="submit-ticket" data-i18n="next">Next</button>
+          <button type="button" id="fill-demo-admin" class="secondary-button" data-i18n="fillDemoAdminEmail">Fill Demo Admin Email</button>
+        </div>
+      </form>
+    </section>
+
+    <div id="admin-dashboard" hidden>
+      <div class="volunteer-session-bar">
+        <p><span data-i18n="signedInAs">Signed in as</span> <strong id="admin-signed-in-user">Pantry Coordinator</strong></p>
+        <button type="button" id="admin-sign-out" class="secondary-button" data-i18n="signOut">Sign Out</button>
+      </div>
+
+      <section id="admin-overview" class="volunteer-panel" aria-labelledby="admin-overview-heading">
+        <h2 id="admin-overview-heading" data-i18n="adminStockOverview">Stock &amp; Hygiene Snapshot</h2>
+        <div class="handoff-options-grid">
+          <div class="handoff-option-card">
+            <h3 data-i18n="adminInStockCountLabel">Food Items In Stock</h3>
+            <p><strong id="admin-instock-count" style="font-size: 1.6rem;">171</strong></p>
+          </div>
+          <div class="handoff-option-card">
+            <h3 data-i18n="adminOutStockCountLabel">Out-of-Stock Alerts</h3>
+            <p><strong id="admin-outstock-count" style="font-size: 1.6rem;">41</strong></p>
+          </div>
+          <div class="handoff-option-card">
+            <h3 data-i18n="adminLastSyncLabel">Last Closing Sync</h3>
+            <p><strong id="admin-last-sync">Today, 6:00 PM</strong></p>
+          </div>
+        </div>
+        <div class="volunteer-subpanel">
+          <h3 data-i18n="adminHygieneQuickToggle">Quick Hygiene Availability (In Stock / Out of Stock)</h3>
+          <div id="admin-hygiene-list" class="volunteer-inventory-list"></div>
+        </div>
+      </section>
+
+            <section id="admin-deliveries" class="volunteer-panel" aria-labelledby="admin-deliveries-heading">
+        <h2 id="admin-deliveries-heading" data-i18n="adminDeliveriesHeading">Incoming Delivery Schedule &amp; Site Alerts</h2>
+        <p class="muted" data-i18n="adminDeliveriesDesc">Log expected food bank deliveries, edit or remove entries, and optionally broadcast a timed site-wide notice below the daily inventory banner.</p>
+
+        <ul id="admin-delivery-list" class="saved-notes-list"></ul>
+
+        <form id="admin-delivery-form" class="volunteer-subpanel" novalidate>
+          <h3 data-i18n="adminAddDeliveryHeading">Log Expected Delivery</h3>
+
+
+          <label for="delivery-partner-search" data-i18n="adminDeliveryPartnerLabel">DMV Food Bank / Rescue Partner</label>
+          <select id="delivery-partner-search">
+            <option value="" data-i18n="adminSelectPartnerOpt">-- Select a DMV Food Bank or Partner --</option>
+            <option value="Capital Area Food Bank (Washington, DC / MD / VA)">Capital Area Food Bank (Washington, DC / MD / VA)</option>
+            <option value="Maryland Food Bank (Baltimore / Statewide MD)">Maryland Food Bank (Baltimore / Statewide MD)</option>
+            <option value="Manna Food Center (Silver Spring / Montgomery County, MD)">Manna Food Center (Silver Spring / Montgomery County, MD)</option>
+            <option value="Community Food Rescue - Montgomery County Food Council (MD)">Community Food Rescue - Montgomery County Food Council (MD)</option>
+            <option value="Food & Friends (Washington, DC / DMV)">Food &amp; Friends (Washington, DC / DMV)</option>
+            <option value="DC Central Kitchen (Washington, DC)">DC Central Kitchen (Washington, DC)</option>
+            <option value="Bread for the City (Washington, DC)">Bread for the City (Washington, DC)</option>
+            <option value="Martha's Table (Washington, DC)">Martha's Table (Washington, DC)</option>
+            <option value="Food for Others (Fairfax / Northern VA)">Food for Others (Fairfax / Northern VA)</option>
+            <option value="Northern Virginia Food Rescue - NOVA-FR (VA)">Northern Virginia Food Rescue - NOVA-FR (VA)</option>
+            <option value="Arlington Food Assistance Center - AFAC (Arlington, VA)">Arlington Food Assistance Center - AFAC (Arlington, VA)</option>
+            <option value="FRESHFARM Food Recovery (DMV Farmers Markets)">FRESHFARM Food Recovery (DMV Farmers Markets)</option>
+            <option value="Every Neighbor United for Food - ENUF / DC Food Rescue">Every Neighbor United for Food - ENUF / DC Food Rescue</option>
+            <option value="Howard County Food Bank - Community Action Council (MD)">Howard County Food Bank - Community Action Council (MD)</option>
+            <option value="Anne Arundel County Food Bank (MD)">Anne Arundel County Food Bank (MD)</option>
+            <option value="Feeding America Regional Partner Hub">Feeding America Regional Partner Hub</option>
+            <option value="Other (Custom Partner / Local Store / Faith Group)" data-i18n="adminOtherPartnerOpt">Other (Custom Partner / Local Store / Faith Group)</option>
+          </select>
+
+
+          <div id="delivery-other-partner-wrap" hidden>
+            <label for="delivery-other-partner" data-i18n="adminDeliveryOtherLabel">Specify Custom Partner / Organization Name</label>
+            <input type="text" id="delivery-other-partner" placeholder="e.g., Laurel Presbyterian Food Drive or Giant Food #128">
+          </div>
+
+          <label for="delivery-category" data-i18n="adminDeliveryCategoryLabel">Delivery Category</label>
+          <select id="delivery-category">
+            <option value="Canned Goods &amp; Grains" data-i18n="catCannedGrains">Canned Goods &amp; Grains</option>
+            <option value="Fresh Produce" data-i18n="catFreshProduce">Fresh Produce</option>
+            <option value="Frozen Meats &amp; Poultry" data-i18n="catFrozenMeats">Frozen Meats &amp; Poultry</option>
+            <option value="Dairy &amp; Refrigerated" data-i18n="catDairy">Dairy &amp; Refrigerated</option>
+            <option value="Bakery &amp; Bread" data-i18n="catBakery">Bakery &amp; Bread</option>
+            <option value="Hygiene &amp; Household Essentials" data-i18n="catHygiene">Hygiene &amp; Household Essentials</option>
+            <option value="Mixed / General Drop-off" data-i18n="catMixed">Mixed / General Drop-off</option>
+          </select>
+
+
+          <div class="handoff-options-grid">
+            <div>
+              <label for="delivery-day" data-i18n="adminDeliveryDaySelect">Expected Day</label>
+              <select id="delivery-day">
+                <option value="Monday" data-i18n="dayMonday">Monday</option>
+                <option value="Tuesday" data-i18n="dayTuesday">Tuesday</option>
+                <option value="Wednesday" data-i18n="dayWednesday">Wednesday</option>
+                <option value="Thursday" data-i18n="dayThursday">Thursday</option>
+                <option value="Friday" data-i18n="dayFriday">Friday</option>
+                <option value="Saturday" data-i18n="daySaturday">Saturday</option>
+              </select>
+            </div>
+            <div>
+              <label for="delivery-time" data-i18n="adminDeliveryTimeSelect">Expected Time (30-Min Slots)</label>
+              <select id="delivery-time">
+                <option value="7:00 AM">7:00 AM</option>
+                <option value="7:30 AM">7:30 AM</option>
+                <option value="8:00 AM">8:00 AM</option>
+                <option value="8:30 AM">8:30 AM</option>
+                <option value="9:00 AM">9:00 AM</option>
+                <option value="9:30 AM" selected>9:30 AM</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="10:30 AM">10:30 AM</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="11:30 AM">11:30 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="12:30 PM">12:30 PM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="1:30 PM">1:30 PM</option>
+                <option value="2:00 PM">2:00 PM</option>
+                <option value="2:30 PM">2:30 PM</option>
+                <option value="3:00 PM">3:00 PM</option>
+                <option value="3:30 PM">3:30 PM</option>
+                <option value="4:00 PM">4:00 PM</option>
+                <option value="4:30 PM">4:30 PM</option>
+                <option value="5:00 PM">5:00 PM</option>
+                <option value="5:30 PM">5:30 PM</option>
+                <option value="6:00 PM">6:00 PM</option>
+                <option value="6:30 PM">6:30 PM</option>
+                <option value="7:00 PM">7:00 PM</option>
+                <option value="7:30 PM">7:30 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <label class="urgent-option" style="margin-top: 0.5rem;">
+            <input type="checkbox" id="delivery-broadcast-check">
+            <span data-i18n="adminBroadcastCheckbox">Also broadcast a site-wide alert below the inventory banner for all visitors</span>
+          </label>
+
+          <div id="delivery-broadcast-options" class="volunteer-subpanel" style="background: var(--surface);" hidden>
+            <label for="delivery-broadcast-message" data-i18n="adminBroadcastMsgLabel">Site-Wide Alert Message (auto-filled or custom)</label>
+            <input type="text" id="delivery-broadcast-message" placeholder="e.g., Incoming delivery Tuesday at 9:30 AM: Capital Area Food Bank - Fresh Produce">
+
+            <div class="handoff-options-grid">
+              <div>
+                <label for="broadcast-duration-mode" data-i18n="adminBroadcastDurationLabel">Auto-Expire After</label>
+                <select id="broadcast-duration-mode">
+                  <option value="manual" data-i18n="adminDurationManual">Indefinite (until manually turned off)</option>
+                  <option value="hours" data-i18n="adminDurationHours">Specific Number of Hours</option>
+                  <option value="days" data-i18n="adminDurationDays">Specific Number of Days</option>
+                </select>
+              </div>
+              <div id="broadcast-amount-wrap" hidden>
+                <label for="broadcast-duration-amount" data-i18n="adminDurationAmountLabel">Duration</label>
+                <select id="broadcast-duration-amount"></select>
+              </div>
+            </div>
+          </div>
+
+          <div id="active-site-alert-box" class="confirmation-banner" hidden>
+            <div class="volunteer-session-bar" style="margin: 0; padding: 0; border: 0; background: transparent;">
+              <span id="active-site-alert-summary"></span>
+              <button type="button" id="turn-off-site-alert" class="secondary-button" data-i18n="adminTurnOffAlertBtn">Turn Off Alert</button>
+            </div>
+          </div>
+
+          <p id="delivery-form-error" class="form-error" role="alert" hidden data-i18n="adminDeliveryError">Select a verified DMV partner from the list (or choose “Other” and enter a valid organization name).</p>
+          <button type="submit" class="submit-ticket" data-i18n="adminAddDeliveryBtn">Add to Schedule</button>
+        </form>
+      </section>
+
+
+      <section id="admin-volunteers" class="volunteer-panel" aria-labelledby="admin-volunteers-heading">
+        <h2 id="admin-volunteers-heading" data-i18n="adminVolunteersHeading">Volunteer Shift &amp; Hours</h2>
+        <p class="muted" data-i18n="adminVolunteersDesc">Review active shift coverage and verify student/community service hours.</p>
+        <ul id="admin-volunteer-roster" class="shift-team-list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <button type="button" id="back-to-top" class="back-to-top" hidden>↑ <span data-i18n="backToTop">Top</span></button>
+  
+<hr class="footer-divider">
+<footer class="home-footer">
+  <p data-i18n="homeFooter">L.O.V.E. App Framework Prototype | SMLP 470</p>
+</footer>
+
+
+  <script src="site.js"></script>
+</body>
+</html>
