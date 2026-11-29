@@ -4563,8 +4563,15 @@
         { name: "Jessica O.", shift: "current", hours: "2.0 hrs" },
         { name: "Marcus T.", shift: "current", hours: "3.5 hrs" },
         { name: "Elena R.", shift: "current", hours: "3.0 hrs" },
-        { name: "Carlos M.", shift: "today", hours: "2.5 hrs" }
+        { name: "David K.", shift: "current", hours: "2.5 hrs" },
+        { name: "Priya S.", shift: "current", hours: "1.5 hrs" },
+        { name: "Carlos M.", shift: "today", hours: "2.5 hrs" },
+        { name: "Hannah W.", shift: "today", hours: "3.0 hrs" },
+        { name: "Devon B.", shift: "today", hours: "2.0 hrs" },
+        { name: "Amina H.", shift: "today", hours: "2.5 hrs" },
+        { name: "Tyler G.", shift: "today", hours: "3.0 hrs" }
       ];
+
       const rosterList = document.getElementById("admin-volunteer-roster");
       if (rosterList) {
         rosterList.replaceChildren(...roster.map((v) => {
