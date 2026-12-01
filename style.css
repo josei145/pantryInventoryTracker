@@ -2154,6 +2154,48 @@ body:has(#admin-login:not([hidden])) .page-intro {
   margin-inline: auto;
 }
 
+.walkthrough-section {
+  max-width: 64rem;
+  margin: 2rem auto 2.5rem;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.walkthrough-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+  text-align: left;
+}
+
+.walkthrough-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.15rem;
+  border: 0.0625rem solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.walkthrough-card h3 {
+  margin: 0 0 0.4rem;
+}
+
+.walkthrough-card p {
+  margin: 0 0 0.85rem;
+  font-size: 0.94rem;
+}
+
+.walkthrough-card video {
+  width: 100%;
+  margin-top: auto;
+  border: 0.0625rem solid var(--border);
+  border-radius: 0.5rem;
+  background: #000000;
+}
+
 @media (min-width: 64rem) {
   body:has(.page-scrollspy:not([hidden])) {
     box-sizing: border-box;
