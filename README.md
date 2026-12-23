@@ -53,10 +53,11 @@ All three system portals are active in this prototype. Click any portal button o
 ---
 
 ## Future Roadmap (V2)
-* **Camera Shelf-Scanning Integration:** Mobile photo-to-inventory recognition allowing volunteers to snap pictures of pantry shelves to auto-update stock counts (paired with mandatory human verification prompts).
-* **Live Backend Database & Role Authentication:** Cloud persistence (e.g., Supabase/Firebase) with staff SSO and automated daily closing-sync reminders.
+* **Built-In Volunteer Messaging:** In-platform shift chat allowing volunteers to coordinate handoffs without sharing personal phone numbers or email addresses after hours.
+* **Live Backend Database & Role Authentication:** Cloud persistence (e.g., Supabase/Firebase) with staff authentication and automated daily closing-sync reminders.
 
 ---
 
 ## Author
-**Jessica Osei** - B.S. Information Science (Minor: Technology Entrepreneurship & Corporate Innovation), University of Maryland | A.S. Computer Science, Prince George's Community College
+**Jessica Osei** | B.S. Information Science (Minor: Technology Entrepreneurship & Corporate Innovation), University of Maryland | A.S. Computer Science, Prince George's Community College  
+*Recipient of the Most Audacious Award, UMD Terrapin Innovation Leadership Program (Dec 2026)*
